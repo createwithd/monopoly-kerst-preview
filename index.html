@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monopoly Ibiza · Christmas</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#170D12; --bg2:#1F1218; --card:#28171F; --card2:#311D27; --line:#45293A;
+  --text:#FBF1EA; --muted:#CDB5AE; --dim:#9C817C;
+  --sun:#F2B24C; --pink:#E0323F; --gold:#FFD27A; --teal:#36C9C6; --red:#E3141B; --green:#5BD39A;
+  --grad:linear-gradient(100deg,#E9A63C 0%,#D8283A 100%);
+  --sky:linear-gradient(180deg,#FF9F5A 0%,#F2577E 38%,#7A2E6E 70%,#2A1430 100%);
+  --r:16px; --hdr:64px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;font-size:15.5px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.01em}
+h2{font-size:clamp(26px,3.4vw,40px);font-weight:700}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sun);margin-bottom:10px}
+.lead{color:var(--muted);font-size:16.5px;max-width:640px}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+section{scroll-margin-top:calc(var(--hh,100px) + 56px)}
+
+/* ---------- top banner with ladder ---------- */
+.topbar{background:#0E070B;border-bottom:1px solid var(--line);font-size:13.5px;position:relative;overflow:hidden}
+.topbar::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,138,61,.14),transparent);transform:translateX(-100%);animation:shine 5s ease-in-out infinite}
+@keyframes shine{60%,100%{transform:translateX(100%)}}
+.topbar .wrap{display:flex;align-items:center;gap:18px;min-height:46px;position:relative;z-index:1}
+.tb-msg{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.tb-msg b{color:var(--gold)}
+.tb-clock{background:var(--grad);color:#fff;font-weight:700;border-radius:999px;padding:3px 10px;font-variant-numeric:tabular-nums;font-size:12.5px;white-space:nowrap}
+.ladder{flex:1;min-width:200px;position:relative;height:46px}
+.ladder .track{position:absolute;left:0;right:0;top:9px;height:5px;border-radius:9px;background:#3A2230}
+.ladder .fill{position:absolute;left:0;top:9px;height:5px;border-radius:9px;background:var(--grad);width:100%;transform-origin:left;transform:scaleX(0);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.ladder .mk{position:absolute;top:3px;transform:translateX(-50%);text-align:center;font-size:10.5px;line-height:1.15;color:var(--dim)}
+.ladder .mk i{display:block;width:17px;height:17px;border-radius:50%;margin:0 auto 2px;background:#3A2230;border:2px solid #0E070B;transition:.4s}
+.ladder .mk.on{color:var(--text)}
+.ladder .mk.on i{background:var(--gold);box-shadow:0 0 12px rgba(255,198,92,.7)}
+@media(max-width:860px){.ladder .mk span{display:none}.ladder{height:16px;min-width:0}.ladder .track,.ladder .fill{top:5px;height:4px}.ladder .mk{top:0}.ladder .mk i{width:13px;height:13px}.topbar .wrap{flex-wrap:wrap;gap:4px 12px;padding-top:7px;padding-bottom:8px}.tb-msg{white-space:normal;font-size:12.5px}.ladder{flex-basis:100%}}
+
+/* ---------- header (as live site) ---------- */
+header.site{position:sticky;top:0;z-index:50;background:rgba(23,13,18,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hdr{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:var(--hdr)}
+.hdr .logo img{height:34px}
+.hdr .icons{display:flex;justify-content:flex-end;gap:18px;align-items:center}
+.hdr .left{display:flex;align-items:center;gap:14px}
+.ico{width:24px;height:24px;stroke:var(--text);fill:none;stroke-width:1.7}
+.cartbtn{position:relative}
+.cartbtn .n{position:absolute;top:-6px;right:-9px;background:var(--pink);color:#fff;font-size:10.5px;font-weight:700;border-radius:999px;min-width:18px;height:18px;display:grid;place-items:center;padding:0 4px;transform:scale(0);transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.cartbtn .n.show{transform:scale(1)}
+nav.menu{display:flex;justify-content:center;gap:40px;padding:0 0 12px;font-size:15px}
+nav.menu a{text-decoration:none;color:var(--muted)}
+nav.menu a.bf{color:var(--sun);font-weight:600}
+.burger{display:none}
+@media(max-width:860px){nav.menu{display:none}.burger{display:block}.hdr .left .search-d{display:none}.hdr .logo img{height:28px}}
+
+/* ---------- BF banner ---------- */
+.bfband{position:relative;overflow:hidden;background:radial-gradient(120% 140% at 50% 120%,#6B1520 0%,#2E0F15 45%,#170D12 80%);border-bottom:1px solid var(--line)}
+.bfband .wrap{display:flex;align-items:center;justify-content:center;gap:22px;min-height:96px;position:relative;z-index:2;text-align:center;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.neon{font-weight:800;font-size:clamp(22px,3.4vw,34px);letter-spacing:.06em;color:#FFF4DC;text-shadow:0 0 6px #F2B24C,0 0 18px #E9A63C,0 0 38px rgba(242,178,76,.55)}
+@keyframes flicker{0%,18%,22%,62%,64%,100%{opacity:1}20%,63%{opacity:.55}}
+.bfband .sub{color:var(--muted);font-size:14px}
+.bfband .sub b{color:var(--gold)}
+.dice-bg{position:absolute;inset:0;z-index:1;pointer-events:none}
+.dice-bg span{position:absolute;top:0;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.55;animation:drift linear infinite}
+
+@keyframes drift{from{transform:translate(0,-20px)}to{transform:translate(18px,150px)}}
+
+/* ---------- breadcrumb ---------- */
+.crumb{font-size:12.5px;color:var(--dim);padding:16px 20px 8px}
+.crumb a{text-decoration:none}
+
+/* ---------- hero ---------- */
+.hero{display:grid;grid-template-columns:1.08fr 1fr;gap:44px;padding-bottom:40px}
+@media(max-width:960px){.hero{grid-template-columns:1fr;gap:22px}}
+.hero>*,.split>*,.crew>*,.cmp>*,.chance-box>*{min-width:0}
+.gal-main{position:relative;border-radius:var(--r);overflow:hidden;background:#fff;aspect-ratio:1/1}
+.gal-main img,.gal-main video{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:0;transition:opacity .45s}
+.gal-main .on{opacity:1}
+.gal-main .badge-bf{position:absolute;top:14px;left:14px;z-index:3;background:#170D12;color:#fff;font-size:12.5px;font-weight:700;border-radius:999px;padding:6px 12px;border:1px solid var(--sun);box-shadow:0 0 14px rgba(242,178,76,.45)}
+.lbl{position:absolute;z-index:3;background:#fff;color:#1d1d1d;font-size:12.5px;font-weight:600;border-radius:999px;padding:6px 12px 6px 10px;box-shadow:0 4px 14px rgba(0,0,0,.25);display:flex;align-items:center;gap:6px;opacity:0;transform:translateY(6px);transition:.4s;white-space:nowrap}
+.lbl::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--pink)}
+.lbl.ok::before{background:#1FA866}
+.lbl.no::before{background:#D23B3B}
+.lbls{position:absolute;inset:0;z-index:3;pointer-events:none}
+.lbls .lbl{opacity:0}
+.lbls.show .lbl{opacity:1;transform:none}
+@media(max-width:600px){.lbl{font-size:11px;padding:4px 9px 4px 8px}}
+.thumbs{display:grid;grid-template-columns:repeat(9,1fr);gap:7px;margin-top:10px}
+.thumbs button{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:1/1;border:2px solid transparent;background:#fff;opacity:.75;transition:.2s}
+.thumbs button.on{border-color:var(--sun);opacity:1}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs .play::after{content:"";position:absolute;inset:0;margin:auto;width:22px;height:22px;border-radius:50%;background:rgba(0,0,0,.6) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M9 7v10l8-5z'/%3E%3C/svg%3E") center/16px no-repeat}
+@media(max-width:600px){.thumbs{grid-template-columns:repeat(9,64px);overflow-x:auto;scrollbar-width:none}}
+
+.buy .pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--sun);border-radius:999px;padding:5px 12px;font-size:12.5px;font-weight:600;color:#FFE9C2;background:rgba(242,178,76,.08)}
+.buy .pill .dot{width:7px;height:7px;border-radius:50%;background:var(--sun);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(255,62,138,0)}0%{box-shadow:0 0 0 0 rgba(255,62,138,.6)}}
+.buy h1{font-size:clamp(30px,3.6vw,42px);font-weight:800;margin:14px 0 8px}
+.buy .intro{color:var(--muted);font-size:16px}
+.buy .facts{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:10px 0 0}
+.buy .facts span{display:flex;align-items:center;gap:5px}
+.price{display:flex;align-items:baseline;gap:12px;margin:18px 0 2px;flex-wrap:wrap}
+.price .now{font-size:40px;font-weight:800;font-variant-numeric:tabular-nums}
+.price .was:empty{display:none}
+.price .was{color:var(--dim);text-decoration:line-through;font-size:18px}
+.price .off:empty{display:none}
+.price .off{background:var(--grad);color:#fff;font-weight:700;font-size:13px;border-radius:7px;padding:3px 8px}
+.price-note{font-size:13px;color:var(--gold)}
+.opts{display:grid;gap:10px;margin:18px 0 14px}
+.opt{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;text-align:left;border:1.5px solid var(--line);background:var(--card);border-radius:14px;padding:13px 15px;position:relative;transition:.2s}
+.opt:hover{border-color:#6A3A55}
+.opt .rd{width:20px;height:20px;border-radius:50%;border:2px solid var(--dim);display:grid;place-items:center}
+.opt.on{border-color:var(--sun);background:linear-gradient(100deg,rgba(242,178,76,.13),rgba(216,40,58,.08))}
+.opt.on .rd{border-color:var(--sun)}
+.opt.on .rd::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--sun)}
+.opt b{font-weight:600}
+.opt small{display:block;color:var(--muted);font-size:12.5px}
+.opt .pr{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.opt .pr s{display:block;font-weight:400;color:var(--dim);font-size:12.5px}
+.opt .tag{position:absolute;top:-10px;right:14px;background:var(--pink);color:#fff;font-size:11px;font-weight:700;border-radius:6px;padding:2px 8px}
+.addon{display:flex;gap:12px;align-items:center;border:1px dashed var(--line);border-radius:12px;padding:10px 12px;margin-bottom:14px;cursor:pointer;font-size:14px}
+.addon input{width:18px;height:18px;accent-color:var(--sun)}
+.addon img{width:46px;height:46px;border-radius:8px;object-fit:cover}
+.addon small{display:block;color:var(--muted);font-size:12.5px}
+.addon .p{margin-left:auto;font-weight:600;white-space:nowrap}
+.cta{position:relative;width:100%;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--grad);color:#fff;font-weight:700;font-size:17px;border-radius:14px;padding:17px 18px;box-shadow:0 10px 30px rgba(216,40,58,.3);overflow:hidden;transition:transform .15s}
+.cta:hover{transform:translateY(-1px)}
+.cta:active{transform:scale(.98)}
+.cta::after{content:"";position:absolute;top:0;bottom:0;width:60px;left:-80px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:sweep 3.6s ease-in-out infinite}
+@keyframes sweep{55%,100%{left:120%}}
+.cta.ghost{background:transparent;border:1.5px solid var(--text);box-shadow:none}
+.cta.ghost::after{display:none}
+.cta.white{background:#fff;color:#170D12;box-shadow:none}
+.cta.white::after{display:none}
+.ship{display:flex;gap:10px;align-items:center;font-size:13.5px;color:var(--muted);margin:12px 0 0}
+.ship b{color:var(--text)}
+.ship .live{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(91,211,154,.6);animation:pulseG 1.8s infinite;flex:none}
+@keyframes pulseG{0%{box-shadow:0 0 0 0 rgba(91,211,154,.6)}100%{box-shadow:0 0 0 8px rgba(91,211,154,0)}}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.trust div{text-align:center;font-size:11.5px;color:var(--muted)}
+.trust svg{width:22px;height:22px;margin:0 auto 4px;stroke:var(--sun);fill:none;stroke-width:1.6}
+.pay{display:flex;gap:6px;justify-content:center;margin-top:12px;flex-wrap:wrap}
+.pay span{font-size:10.5px;font-weight:700;border:1px solid var(--line);border-radius:5px;padding:3px 7px;color:var(--muted)}
+
+/* ---------- gold box add-on ---------- */
+.addon{border:1.5px solid #6B4A22;background:linear-gradient(100deg,rgba(242,178,76,.10),rgba(242,178,76,.03))}
+.addon img{background:#fff;width:54px;height:54px}
+.addon.on{border-color:var(--sun);box-shadow:0 0 0 3px rgba(242,178,76,.15)}
+.addon b{font-weight:600}
+.goldcard{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;background:linear-gradient(120deg,#3A2412,#2A1710 60%,#28171F);border:1px solid #6B4A22;border-radius:16px;padding:14px;margin:0 0 22px}
+.goldcard img{width:120px;height:120px;border-radius:12px;object-fit:cover;background:#fff}
+.goldcard b{display:block;font-size:16px}
+.goldcard p{font-size:13.5px;color:var(--muted);margin:4px 0 10px}
+.goldcard button{border:1.5px solid var(--sun);border-radius:10px;padding:8px 12px;font-weight:600;font-size:13.5px}
+.goldcard button:hover{background:var(--sun);color:#170D12}
+@media(max-width:520px){.goldcard{grid-template-columns:84px 1fr}.goldcard img{width:84px;height:84px}}
+.bundle-wide{grid-column:1/-1;display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.bundle-wide .ic{flex:none;width:58px;height:58px;border-radius:14px;background:var(--grad);display:grid;place-items:center;font-weight:800;font-size:20px;color:#fff}
+.bundle-wide div{flex:1;font-size:14px;color:var(--muted)}
+.bundle-wide div b{display:block;color:var(--text);font-size:16px}
+.bundle-wide .btn{flex:none;margin:0;border:1.5px solid var(--sun);border-radius:10px;padding:10px 14px;font-weight:600;font-size:14px;transition:.2s}
+.bundle-wide .btn:hover{background:var(--sun);color:#170D12}
+@media(max-width:520px){.bundle-wide{flex-wrap:wrap}.bundle-wide .btn{width:100%}}
+
+/* ---------- marquee ---------- */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#120A0E;overflow:hidden;padding:14px 0}
+.marquee .row{display:flex;gap:40px;width:max-content;animation:mq 38s linear infinite;font-weight:700;font-size:20px;letter-spacing:.02em}
+.marquee .row span{display:flex;align-items:center;gap:40px;color:#F6D9CF;white-space:nowrap}
+.marquee .row span::after{content:"";width:12px;height:12px;border-radius:3px;background:var(--grad);transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- chips ---------- */
+.chips{position:sticky;top:var(--hh,100px);z-index:40;background:rgba(23,13,18,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.chips .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px 20px;scrollbar-width:none}
+.chips a{flex:none;text-decoration:none;font-size:13.5px;border:1px solid var(--line);border-radius:999px;padding:6px 14px;color:var(--muted);transition:.2s}
+.chips a.on,.chips a:hover{border-color:var(--sun);color:var(--text)}
+
+/* ---------- generic sections ---------- */
+.sec{padding:84px 0;position:relative}
+.sec.alt{background:var(--bg2)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:28px}.sec{padding:60px 0}}
+.ph{position:relative;border-radius:var(--r);overflow:hidden;background:#000}
+.ph img,.ph video{width:100%;height:100%;object-fit:cover}
+.checks{list-style:none;display:grid;gap:10px;margin:20px 0 26px}
+.checks li{display:flex;gap:10px;align-items:flex-start}
+.checks li::before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:50%;background:rgba(91,211,154,.15) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' stroke='%235BD39A' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.checks b{font-weight:600}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- clubs / property cards ---------- */
+.clubs-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:34px}
+@media(max-width:900px){.clubs-head{grid-template-columns:1fr;gap:12px}}
+.props{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;perspective:1200px}
+@media(max-width:900px){.props{grid-template-columns:repeat(2,1fr);gap:12px}.prop{aspect-ratio:4/5}}
+.prop{position:relative;aspect-ratio:1/1;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.16,1,.3,1);cursor:pointer}
+.prop.flip{transform:rotateY(180deg)}
+.prop .f,.prop .b{position:absolute;inset:0;border-radius:12px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.prop .f{background:#FBF6EE;color:#1a1a1a;border:6px solid #FBF6EE;box-shadow:0 12px 30px rgba(0,0,0,.35);display:flex;flex-direction:column}
+.prop .band{background:var(--c,#2a9d8f);color:#fff;text-align:center;padding:12px 8px 10px;border:2px solid #1a1a1a}
+.prop .band small{display:block;font-size:9.5px;letter-spacing:.18em;font-weight:600;opacity:.9}
+.prop .band b{display:block;font-size:clamp(14px,1.6vw,19px);font-weight:800;text-transform:uppercase;line-height:1.1;margin-top:3px}
+.prop .body{flex:1;border:2px solid #1a1a1a;border-top:0;padding:12px 10px;display:flex;flex-direction:column;justify-content:space-between;text-align:center;font-size:12.5px}
+.prop .body .k{font-size:11px;letter-spacing:.14em;color:#6b6b6b;text-transform:uppercase}
+.prop .body .val{font-size:clamp(15px,1.5vw,18px);font-weight:700;margin:6px 0}
+.prop .tap{font-size:11px;color:#8a8a8a}
+.prop .b{transform:rotateY(180deg);background:var(--grad);color:#fff;padding:18px;display:flex;flex-direction:column;justify-content:center;gap:10px;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.prop .b b{font-size:18px;line-height:1.2}
+.prop .b p{font-size:13.5px;opacity:.95}
+.clubs-photo{margin-top:34px;display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.clubs-photo .ph{aspect-ratio:auto}
+@media(max-width:900px){.clubs-photo{grid-template-columns:1fr}}
+
+/* ---------- chance card ---------- */
+.chance-box{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media(max-width:900px){.chance-box{grid-template-columns:1fr}}
+.deck{position:relative;height:330px;perspective:1400px;display:grid;place-items:center}
+.deck .stack{position:absolute;width:260px;height:170px;border-radius:14px;background:#F28C28;border:6px solid #FBF6EE;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.deck .stack:nth-child(1){transform:translate(10px,14px) rotate(4deg)}
+.deck .stack:nth-child(2){transform:translate(5px,7px) rotate(2deg)}
+.card3d{position:absolute;width:260px;height:170px;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.16,1,.3,1)}
+.card3d.drawn{transform:translateY(-40px) rotateY(180deg) rotateZ(-3deg) scale(1.12)}
+.card3d .cf,.card3d .cb{position:absolute;inset:0;border-radius:14px;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:6px solid #FBF6EE;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.card3d .cf{background:#F28C28;color:#fff;font-weight:800;font-size:44px;letter-spacing:.04em}
+.card3d .cf small{font-size:13px;letter-spacing:.3em;font-weight:600}
+.card3d .cb{transform:rotateY(180deg);background:#FBF6EE;color:#1a1a1a;padding:16px}
+.card3d .cb .t{font-size:11px;letter-spacing:.3em;color:#F28C28;font-weight:700}
+.card3d .cb .m{font-size:19px;font-weight:800;margin-top:8px;line-height:1.2}
+.draw-btn{margin-top:4px}
+.chance-note{font-size:12.5px;color:var(--dim);margin-top:10px}
+
+/* ---------- day to night (memories) ---------- */
+.sky{position:relative;overflow:hidden;padding:110px 0 90px;background:#170D12}
+.sky .layer{position:absolute;inset:0;background:var(--sky);opacity:var(--o,1);transition:opacity .2s linear}
+.sky .night{position:absolute;inset:0;background:linear-gradient(180deg,#130A1E 0%,#1E0F26 60%,#170D12 100%);opacity:var(--n,0)}
+.sky .sun{position:absolute;left:72%;width:200px;height:200px;margin-left:-100px;border-radius:50%;background:radial-gradient(circle,#FFE9A8 0%,#FFB259 45%,rgba(255,138,61,0) 70%);top:var(--sy,20%);opacity:var(--so,1)}
+.sky .rock{position:absolute;left:0;bottom:0;width:100%;height:150px;z-index:1}
+.sky .stars{position:absolute;inset:0;opacity:var(--n,0)}
+.sky .stars i{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.2}}
+.sky .wrap{position:relative;z-index:2}
+.sky h2{text-shadow:0 2px 20px rgba(0,0,0,.35)}
+.mem-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+.mem-grid .ph{aspect-ratio:4/5;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.mem-grid .ph:nth-child(odd){transform:translateY(22px)}
+.mem-grid figcaption{position:absolute;left:10px;bottom:10px;right:10px}
+@media(max-width:900px){.mem-grid{grid-template-columns:repeat(2,1fr)}.mem-grid .ph:nth-child(odd){transform:none}}
+.sky .lead{color:#FFF1EA}
+
+/* ---------- gift ---------- */
+.gift-imgs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.gift-imgs .ph{aspect-ratio:4/5}
+.gift-imgs .ph:last-child{transform:translateY(34px)}
+.gift-imgs{align-items:center}
+.gift-imgs .gvid{aspect-ratio:9/16;background:#000;position:relative}
+.gvid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gvid .snd{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:rgba(0,0,0,.6);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 14px;font:600 13px Poppins,sans-serif;white-space:nowrap;cursor:pointer;backdrop-filter:blur(6px)}
+.deadline{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 22px}
+.deadline .cal{flex:none;width:52px;text-align:center;border-radius:10px;overflow:hidden;background:#fff;color:#170D12}
+.deadline .cal b{display:block;background:var(--red);color:#fff;font-size:10px;letter-spacing:.1em;padding:2px 0}
+.deadline .cal span{font-size:22px;font-weight:800}
+.deadline p{font-size:14px;color:var(--muted)}
+.deadline p b{color:var(--text)}
+
+/* ---------- crew ---------- */
+.crew{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media(max-width:900px){.crew{grid-template-columns:1fr}}
+.splitter{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin:22px 0}
+.splitter .row{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--muted)}
+.splitter input[type=range]{width:100%;accent-color:var(--pink);margin:14px 0 6px}
+.splitter .big{font-size:42px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
+.splitter .big small{font-size:15px;font-weight:500;color:var(--muted)}
+.bundles{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bundle{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.bundle img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.bundle .in{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.bundle .in b{font-size:17px}
+.bundle .in .pp{color:var(--gold);font-weight:600;font-size:14px}
+.bundle .in s{color:var(--dim);font-size:13px}
+.bundle .btn{margin-top:auto;border:1.5px solid var(--sun);border-radius:10px;padding:10px;font-weight:600;font-size:14px;transition:.2s}
+.bundle .btn:hover{background:var(--sun);color:#170D12}
+
+/* ---------- videos ---------- */
+.vids{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+@media(max-width:900px){.vids{grid-template-columns:repeat(4,70%);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.vids>*{scroll-snap-align:start}}
+.vcard{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#000;cursor:pointer}
+.vcard img,.vcard video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vcard .pl{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,rgba(0,0,0,0) 50%,rgba(0,0,0,.65));transition:.3s}
+.vcard .pl i{width:62px;height:62px;border-radius:50%;background:rgba(255,255,255,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23170D12' d='M9 7v10l8-5z'/%3E%3C/svg%3E") center/30px no-repeat;box-shadow:0 0 0 0 rgba(255,255,255,.5);animation:ring 2.2s infinite}
+@keyframes ring{70%,100%{box-shadow:0 0 0 18px rgba(255,255,255,0)}}
+.vcard .cap{position:absolute;left:12px;right:12px;bottom:12px;font-size:13.5px;font-weight:600;line-height:1.3}
+.vcard.playing .pl{opacity:0;pointer-events:none}
+
+/* ---------- compare ---------- */
+.cmp{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:stretch;margin-top:34px}
+@media(max-width:900px){.cmp{grid-template-columns:1fr}}
+table.t{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+table.t th,table.t td{padding:13px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+table.t tr:last-child td{border-bottom:0}
+table.t th{font-size:13px;color:var(--muted);font-weight:600}
+table.t th.us{background:var(--grad);color:#fff}
+table.t td.us{background:rgba(255,138,61,.07);font-weight:500}
+table.t td:first-child{font-weight:600;color:var(--text);width:24%}
+.x{color:#F07A7A}.v{color:var(--green)}
+.cmp .ph{min-height:420px}
+.know{background:var(--card2);border-radius:14px;padding:14px 16px;font-size:13.5px;color:var(--muted);margin-top:14px}
+.know b{color:var(--gold)}
+
+/* ---------- press ---------- */
+.press{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+@media(max-width:900px){.press{grid-template-columns:1fr}}
+.press a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;transition:.2s}
+.press a:hover{border-color:var(--sun);transform:translateY(-2px)}
+.press .src{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sun);font-weight:700}
+.press .hl{font-size:17px;font-weight:600;margin:8px 0;line-height:1.3}
+.press .dt{font-size:12.5px;color:var(--dim)}
+
+/* ---------- faq ---------- */
+.faq{max-width:780px;margin:30px auto 0}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{list-style:none;display:flex;justify-content:space-between;gap:20px;font-weight:600;cursor:pointer;font-size:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--sun);font-size:22px;line-height:1;transition:.3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--muted);margin-top:10px;font-size:14.5px}
+
+/* ---------- final ---------- */
+.final{position:relative;overflow:hidden;background:radial-gradient(90% 120% at 80% 100%,#B5142A 0%,#5E0912 55%,#14070A 100%)}
+.final .split{grid-template-columns:1fr 1.1fr}
+@media(max-width:900px){.final .split{grid-template-columns:minmax(0,1fr)}.cmp{grid-template-columns:minmax(0,1fr)}table.t{table-layout:fixed;font-size:12.5px}table.t th,table.t td{padding:10px 8px}.bigclock div{min-width:0;flex:1}.cmp .ph{min-height:0}}
+.final .ph{aspect-ratio:4/5}
+.bigclock{display:flex;gap:10px;margin:20px 0 26px}
+.bigclock div{background:#0E070B;border:1px solid var(--line);border-radius:12px;min-width:68px;text-align:center;padding:10px 6px}
+.bigclock b{display:block;font-size:30px;font-weight:800;font-variant-numeric:tabular-nums}
+.bigclock span{font-size:11px;color:var(--dim);letter-spacing:.12em;text-transform:uppercase}
+.final .btns{display:grid;gap:12px;max-width:420px}
+footer{border-top:1px solid var(--line);padding:30px 0 110px;font-size:12px;color:var(--dim);text-align:center}
+
+/* ---------- drawer ---------- */
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:80;opacity:0;pointer-events:none;transition:.3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--bg2);z-index:90;transform:translateX(100%);transition:transform .45s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;border-left:1px solid var(--line)}
+.drawer.on{transform:none}
+.dr-h{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid var(--line)}
+.dr-h b{font-size:18px}
+.dr-lad{padding:14px 20px;border-bottom:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+.dr-lad b{color:var(--gold)}
+.dr-lad .bar{height:6px;border-radius:9px;background:#3A2230;margin-top:8px;overflow:hidden}
+.dr-lad .bar i{display:block;height:100%;background:var(--grad);transform-origin:left;transform:scaleX(0);transition:transform .6s}
+.dr-body{flex:1;overflow:auto;padding:16px 20px;display:grid;gap:14px;align-content:start}
+.line{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center}
+.line img{width:64px;height:64px;border-radius:10px;object-fit:cover;background:#fff}
+.line small{display:block;color:var(--muted);font-size:12.5px}
+.line .p{font-weight:700;text-align:right}
+.line .p s{display:block;color:var(--dim);font-weight:400;font-size:12px}
+.line .rm{font-size:12px;color:var(--dim);text-decoration:underline;margin-top:2px}
+.upsell{border:1px dashed var(--sun);border-radius:14px;padding:12px;display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;font-size:13.5px}
+.upsell img{width:56px;height:56px;border-radius:8px;object-fit:cover}
+.upsell button{border:1.5px solid var(--sun);border-radius:9px;padding:7px 10px;font-weight:600;font-size:13px;white-space:nowrap}
+.dr-f{padding:16px 20px;border-top:1px solid var(--line)}
+.dr-f .tot{display:flex;justify-content:space-between;font-size:17px;font-weight:700;margin-bottom:4px}
+.dr-f .sav{font-size:13px;color:var(--green);margin-bottom:12px}
+.empty{color:var(--muted);text-align:center;padding:30px 0}
+
+/* ---------- mobile sticky ---------- */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(14,7,11,.96);border-top:1px solid var(--line);display:none;transform:translateY(110%);transition:transform .35s}
+.mbar.show{transform:none}
+.mbar .cta{padding:14px;font-size:16px}
+@media(max-width:960px){.mbar{display:block}}
+
+/* ---------- dice roll + confetti ---------- */
+.roll{position:fixed;inset:0;pointer-events:none;z-index:100}
+.die{position:absolute;width:46px;height:46px;transform-style:preserve-3d}
+.die .fc{position:absolute;inset:0;background:#fff;border-radius:9px;box-shadow:inset 0 0 0 1px #ddd}
+.die .fc::before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:#170D12;top:50%;left:50%;margin:-4.5px}
+.cfx{position:absolute;width:9px;height:14px;border-radius:2px}
+
+/* ---------- toast ---------- */
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,30px);background:#fff;color:#170D12;font-weight:600;font-size:14px;border-radius:999px;padding:10px 18px;z-index:110;opacity:0;transition:.35s;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- uitleg (CRO post-its) ---------- */
+.uitleg-btn{position:fixed;left:16px;bottom:16px;z-index:120;background:#FFE066;color:#3a2f00;font-weight:700;font-size:14px;border-radius:12px;padding:10px 16px;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+@media(max-width:960px){.uitleg-btn{bottom:84px;left:10px;padding:8px 12px;font-size:13px}}
+.note{position:absolute;z-index:30;width:220px;background:#FFE066;color:#2b2300;font-size:12.5px;line-height:1.4;padding:10px 12px;border-radius:4px;box-shadow:0 8px 20px rgba(0,0,0,.35);transform:rotate(-1.5deg);display:none;font-weight:400}
+.note b{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:3px}
+.note::after{content:"";position:absolute;width:12px;height:12px;background:#FFE066;transform:rotate(45deg);left:18px;bottom:-6px}
+body.uitleg .note{display:block}
+@media(max-width:700px){.note{width:180px;font-size:11.5px}}
+
+
+/* ================= SANTA STYLE (v02) ================= */
+:root{
+  --bg:#14070A; --bg2:#9E1020; --card:#2A0F14; --card2:#3A141B; --line:#4E1C24;
+  --text:#FFF7F2; --muted:#E9CFCB; --dim:#B48D8B;
+  --sun:#F4C04E; --pink:#D7182C; --gold:#FFD873; --red:#D7182C;
+  --grad:linear-gradient(100deg,#E3202F 0%,#A60E1D 100%);
+  --fur:radial-gradient(circle at 50% 0,#fff 62%,transparent 64%) 0 0/26px 22px repeat-x;
+}
+.script{font-family:'Mountains of Christmas',cursive;font-weight:700;letter-spacing:0}
+.eyebrow{font-family:'Mountains of Christmas',cursive;text-transform:none;letter-spacing:0;font-size:24px;color:var(--gold);margin-bottom:4px}
+.grad-text{background:linear-gradient(100deg,#FFD873,#F4C04E 40%,#fff 100%);-webkit-background-clip:text;background-clip:text}
+/* sneeuw over de hele pagina */
+.snow{position:fixed;inset:0;pointer-events:none;z-index:45;overflow:hidden}
+.snow i{position:absolute;top:-10px;border-radius:50%;background:#fff;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(30px,105vh)}}
+/* banner: kerstmanrood met bontrand */
+.bfband{background:linear-gradient(180deg,#D7182C,#A50E1E)!important;border-bottom:0;padding-bottom:14px}
+.bfband::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;z-index:3;background:radial-gradient(circle at 13px 0,transparent 13px,#14070A 14px) 0 0/26px 14px repeat-x}
+.bfband .neon{font-family:'Mountains of Christmas',cursive;font-size:clamp(30px,4.6vw,50px);letter-spacing:.01em;color:#fff;text-shadow:0 3px 0 rgba(0,0,0,.18)}
+.bfband .sub{color:#FFE6E6}
+.bfband .sub b{color:#FFE08A}
+.hat{width:58px;height:50px;flex:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.25))}
+@media(max-width:600px){.hat{width:40px;height:34px}}
+/* bontrand bovenaan rode secties */
+.furtop{position:relative}
+.furtop::before{content:"";position:absolute;left:0;right:0;top:-1px;height:24px;background:#fff;
+  -webkit-mask:radial-gradient(circle at 11px 12px,#000 11px,transparent 12px) 0 0/20px 24px repeat-x, linear-gradient(#000,#000) 0 0/100% 12px no-repeat;
+  mask:radial-gradient(circle at 11px 12px,#000 11px,transparent 12px) 0 0/20px 24px repeat-x, linear-gradient(#000,#000) 0 0/100% 12px no-repeat;z-index:2}
+/* rode secties */
+.sec.alt{background:radial-gradient(120% 90% at 50% 0,#B5142A 0%,#8C0D1B 60%,#740A16 100%)}
+.sec.alt .lead,.sec.alt .chance-note{color:#FBE1DE}
+.sec.alt .splitter,.sec.alt .bundle,.sec.alt .bundle-wide,.sec.alt table.t,.sec.alt .faq details{background:rgba(40,6,10,.55);border-color:rgba(255,255,255,.16)}
+.sec.alt .faq details{background:transparent;border-color:rgba(255,255,255,.22)}
+.sec.alt .faq summary::after{color:#FFD873}
+.sec.alt .faq details p{color:#FBE1DE}
+.sec.alt .cta.ghost{border-color:#fff}
+/* riem met gouden gesp */
+.belt{height:46px;background:#111;position:relative;border-top:3px solid #000;border-bottom:3px solid #000}
+.belt span{position:absolute;left:50%;top:50%;width:86px;height:64px;transform:translate(-50%,-50%);border:9px solid #E9B53E;border-radius:10px;background:#111;box-shadow:inset 0 0 0 3px #B8862A,0 4px 12px rgba(0,0,0,.5)}
+.belt span::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:30px;transform:translate(-50%,-50%);background:#E9B53E;border-radius:3px}
+/* zuurstokstreep op labels */
+.opt .tag{background:repeating-linear-gradient(-45deg,#D7182C 0 8px,#fff 8px 16px);color:#8A0C18;text-shadow:0 0 3px #fff,0 0 3px #fff;border:1px solid #fff}
+.gal-main .badge-bf{background:#fff;color:#B3121F;border:0;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.buy .pill{border-color:#fff;color:#fff;background:rgba(215,24,44,.25)}
+.buy .pill .dot{background:#fff}
+.cta{box-shadow:0 10px 30px rgba(215,24,44,.4),inset 0 -3px 0 rgba(0,0,0,.18)}
+.opt.on{border-color:#fff;background:linear-gradient(100deg,rgba(215,24,44,.28),rgba(215,24,44,.10))}
+.opt.on .rd{border-color:#fff}.opt.on .rd::after{background:#fff}
+.marquee{background:#fff}.marquee .row span{color:#B3121F}
+/* ---------- gouden-doos blok ---------- */
+.gbx{padding:90px 0 100px;background:radial-gradient(80% 70% at 25% 40%,#3B2410 0%,#1C0B0D 60%,#14070A 100%);position:relative;overflow:hidden}
+.gbx::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,rgba(244,192,78,.18),transparent 40%),radial-gradient(circle at 80% 70%,rgba(215,24,44,.18),transparent 45%);pointer-events:none}
+.gbx .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:54px;align-items:center;position:relative}
+@media(max-width:900px){.gbx .wrap{grid-template-columns:minmax(0,1fr);gap:28px}.gbx{padding:60px 0 70px}}
+.gbx-main{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 2px rgba(244,192,78,.55)}
+.gbx-main img,.gbx-main video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s}
+.gbx-main video{object-fit:contain;background:#000}
+.gbx-main img.on,.gbx-main video.on{opacity:1}
+.gbx-main .snd{display:none;z-index:3}.gbx-main.vid-on .snd{display:block}
+.gbx-main.vid-on .gbx-price{opacity:0}
+.gbx-thumbs button{position:relative}
+.gbx-thumbs .play::after{content:"";position:absolute;inset:0;margin:auto;width:34px;height:34px;border-radius:50%;background:rgba(0,0,0,.6) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M9 7v10l8-5z'/%3E%3C/svg%3E") center/22px no-repeat}
+.gbx-price{position:absolute;right:16px;top:16px;z-index:2;width:104px;height:104px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFE9A6,#E9B53E 55%,#B8862A);color:#3A2306;display:grid;place-items:center;text-align:center;font-weight:800;line-height:1.05;box-shadow:0 10px 24px rgba(0,0,0,.45);transform:rotate(8deg)}
+.gbx-price small{display:block;font-size:11px;font-weight:600}
+.gbx-price b{font-size:24px}
+.gbx-thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.gbx-thumbs button{border-radius:12px;overflow:hidden;aspect-ratio:1/1;border:2px solid transparent;opacity:.7;transition:.2s}
+.gbx-thumbs button.on{border-color:var(--sun);opacity:1}
+.gbx-thumbs img{width:100%;height:100%;object-fit:cover}
+.gbx h2{font-size:clamp(30px,4vw,48px)}
+.gbx h2 .gold{background:linear-gradient(100deg,#FFE9A6,#E9B53E 45%,#C98F25);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fit{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.05);border:1px solid rgba(244,192,78,.35);border-radius:16px;padding:14px 16px;margin:20px 0 6px}
+.fit svg{flex:none;width:92px;height:62px}
+.fit p{font-size:14px;color:var(--muted)}
+.fit p b{color:var(--text);display:block;font-size:15px}
+.gbx .checks li::before{background-color:rgba(244,192,78,.16);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' stroke='%23F4C04E' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E")}
+.gbx .btns{display:grid;gap:10px;max-width:440px}
+.cta.goldbtn{background:linear-gradient(100deg,#FFE29A,#E9B53E 50%,#C98F25);color:#2B1804;box-shadow:0 10px 30px rgba(233,181,62,.35)}
+.gbx-note{font-size:12.5px;color:var(--dim);margin-top:10px}
+.trust div{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;line-height:1.3}
+.trust svg{display:block;margin:0 0 6px}
+.qpick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:440px;margin:0 0 12px}
+.qpick button{border:1.5px solid rgba(255,255,255,.22);border-radius:12px;padding:8px 4px;text-align:center;background:rgba(0,0,0,.25);transition:.2s}
+.qpick button b{display:block;font-size:13.5px}
+.qpick button span{display:block;font-size:11.5px;color:var(--muted)}
+.qpick button.on{border-color:#F4C04E;background:rgba(244,192,78,.14)}
+.qpick button.on span{color:#FFD873}
+.gbx-media{display:grid;grid-template-columns:.62fr 1fr;gap:14px;align-items:start}
+.gbx-media .gvid{aspect-ratio:9/16;border-radius:18px;margin-top:40px}
+.gbx .deadline{background:rgba(255,255,255,.05);border-color:rgba(244,192,78,.3)}
+@media(max-width:520px){.gbx-media{grid-template-columns:1fr 1.3fr;gap:10px}.gbx-media .gvid{margin-top:0}.gbx-price{width:78px;height:78px;right:8px;top:8px}.gbx-price b{font-size:18px}}
+
+@media (prefers-reduced-motion:reduce){.snow{display:none}*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+
+<!-- HEADER (as ibizaboardgame.com) -->
+<header class="site" id="top">
+  <div class="wrap">
+    <div class="hdr">
+      <div class="left">
+        <button class="burger" aria-label="Menu"><svg class="ico" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+        <button class="search-d" aria-label="Search"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+      </div>
+      <a class="logo" href="#top"><img src="img/logo.png" alt="Monopoly"></a>
+      <div class="icons">
+        <button aria-label="Account" class="search-d"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></button>
+        <button class="cartbtn" id="openCart" aria-label="Cart"><svg class="ico" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><span class="n" id="cartN">0</span></button>
+      </div>
+    </div>
+    <nav class="menu"><a href="#top">Home</a><a href="#buy">Order Now</a><a href="#faq">Contact</a><a href="#gift" class="bf">Christmas gifts</a></nav>
+  </div>
+</header>
+
+<!-- BF band -->
+<div class="bfband">
+  <div class="dice-bg" id="diceBg"></div>
+  <div class="wrap">
+    <svg class="hat" viewBox="0 0 64 56" aria-hidden="true"><path d="M8 44C10 24 22 8 40 8c8 0 14 6 16 14l-8 4c-2-5-5-8-9-8-9 0-16 12-17 26z" fill="#E3202F"/><path d="M10 46c-4-2-4-8 1-9 12-3 32-3 44 0 5 1 5 7 1 9-14 3-32 3-46 0z" fill="#fff"/><circle cx="54" cy="26" r="7" fill="#fff"/></svg><div class="neon">Put Ibiza under the tree</div>
+    <div class="sub">Order by <b>16 December</b> for delivery before Christmas · we ship to the UK, EU <b>and worldwide</b></div>
+  </div>
+</div>
+
+<div class="wrap crumb"><a href="#top">Home</a> / <a href="#buy">Order Now</a> / Official Monopoly Ibiza</div>
+
+<!-- HERO -->
+<section class="wrap hero" id="buy">
+  <div class="gallery" style="position:relative">
+    <div class="note" style="top:-10px;right:10px"><b>Product meteen herkenbaar</b>Eerste foto blijft doos + bord + pionnen. Kerstboom-foto en de gouden doos zitten in de galerij.</div>
+    <div class="gal-main" id="galMain">
+      <span class="badge-bf">🎅 Santa's favourite gift</span>
+    </div>
+    <div class="thumbs" id="thumbs"></div>
+  </div>
+
+  <div class="buy" style="position:relative">
+    <span class="pill"><span class="dot"></span>Christmas · order by 16 Dec for delivery before Christmas</span>
+    <h1>Official Monopoly Ibiza</h1>
+    <p class="intro">Buy Ushuaïa. Build hotels on Hï Ibiza. Charge rent at Blue Marlin. The Limited Edition board with the island's real clubs, beach spots and restaurants.</p>
+    <div class="facts"><span>✦ Limited Edition</span><span>✦ Ibiza Chance cards</span><span>✦ Optional gold gift box</span></div>
+
+    <div class="price">
+      <span class="now" id="pNow">€89,99</span><span class="was" id="pWas"></span><span class="off" id="pOff"></span>
+    </div>
+    <div class="price-note" id="pNote">More boards, lower price per board</div>
+    <div class="note" style="top:150px;right:-30px"><b>Normale prijs terug</b>1 bord weer €89,99 zonder doorgestreepte prijs. Korting zit alleen in de bundels.</div>
+
+    <div class="opts" id="opts">
+      <button class="opt on" data-q="1"><span class="rd"></span><span><b>1 × Monopoly Ibiza</b><small>For you, or one very lucky person</small></span><span class="pr">€89,99</span></button>
+      <button class="opt" data-q="2"><span class="tag">Most popular</span><span class="rd"></span><span><b>2 × Monopoly Ibiza</b><small>One to keep, one to give · €80,00 per board</small></span><span class="pr">€159,99<s>€179,98</s></span></button>
+      <button class="opt" data-q="5"><span class="rd"></span><span><b>5 × Monopoly Ibiza</b><small>The whole crew · €75,00 per board</small></span><span class="pr">€374,99<s>€449,95</s></span></button>
+      <button class="opt" data-q="10"><span class="rd"></span><span><b>10 × Monopoly Ibiza</b><small>Family, team or villa · €70,00 per board</small></span><span class="pr">€699,99<s>€899,90</s></span></button>
+    </div>
+    <div class="note" style="top:395px;left:-240px"><b>Staffel</b>1 = €89,99 · 2 = €159,99 (gegeven) · 5 = €374,99 en 10 = €699,99 zijn voorstellen (€75 en €70 per bord). Graag bevestigen.</div>
+    <label class="addon" id="addonRow"><input type="checkbox" id="wrapChk"><img src="img/goldbox-empty-open.jpg" alt="Gold magnetic gift box"><span><b>Gift-ready in a gold box</b><small>Made to fit the game exactly · magnetic lid · per board</small></span><span class="p">+€19,99</span></label>
+    <div class="note" style="top:660px;left:-240px"><b>Gouden doos</b>Upsell van €19,99 per bord, net boven de knop. Wie een cadeau koopt, wil het mooi geven.</div>
+
+
+    <button class="cta" id="addBtn" data-add>🎁 Add to cart · <span id="ctaP">€89,99</span></button>
+    <div class="ship"><span class="live"></span><span>Order before <b>23:30</b> and we ship it <b id="shipDay">tomorrow</b>. Tracking by email.</span></div>
+    <div class="note" style="bottom:70px;right:-20px"><b>Op tijd onder de boom</b>Verzenddag en track &amp; trace direct bij de knop: minder twijfel over kerst.</div>
+
+    <div class="trust">
+      <div><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Limited Edition</div>
+      <div><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>Ships next working day</div>
+      <div><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 11-3-6.2"/><path d="M20 4v5h-5"/></svg>Refund policy</div>
+      <div><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg>Secure checkout</div>
+    </div>
+    <div class="pay"><span>Apple Pay</span><span>PayPal</span><span>AMEX</span><span>VISA</span><span>Mastercard</span><span>Bancontact</span></div>
+  </div>
+</section>
+
+<!-- marquee -->
+<div class="marquee" aria-hidden="true"><div class="row" id="mq"></div></div>
+
+<!-- chips -->
+<nav class="chips"><div class="wrap">
+  <a href="#gift">Gift &amp; gold box</a><a href="#clubs">The clubs</a><a href="#chance">Chance cards</a><a href="#island">Missing Ibiza?</a><a href="#crew">Your crew</a><a href="#videos">Videos</a><a href="#compare">Compare</a><a href="#faq">Questions</a>
+</div></nav>
+
+<!-- GIFT + GOLD BOX (avatar 1) -->
+<div class="belt" aria-hidden="true"><span></span></div>
+<section class="gbx" id="gift">
+  <div class="wrap">
+    <div class="reveal" style="position:relative">
+      <div class="gbx-main" id="gbxMain">
+        <span class="gbx-price"><span><small>gold box</small><b>€19,99</b><small>per board</small></span></span>
+        <img class="on" src="img/xmas-goldbox-tree.jpg" alt="Monopoly Ibiza in the gold gift box under the Christmas tree">
+        <video id="giftVid" src="vid/gift-reveal.mp4" poster="img/poster-gift-reveal.jpg" muted loop playsinline preload="metadata"></video>
+        <img src="img/ai-03-kerstboom.jpg" alt="Monopoly Ibiza under the Christmas tree" loading="lazy">
+        <button class="snd" id="giftSnd" type="button">🔊 Tap for sound</button>
+      </div>
+      <div class="gbx-thumbs" id="gbxThumbs">
+        <button class="on" aria-label="Gold box under the tree"><img src="img/xmas-goldbox-tree.jpg" alt=""></button>
+        <button class="play" aria-label="Gift video"><img src="img/poster-gift-reveal.jpg" alt=""></button>
+        <button aria-label="Under the tree"><img src="img/ai-03-kerstboom.jpg" alt=""></button>
+      </div>
+      <div class="note" style="top:-20px;left:-10px"><b>Eén cadeaublok</b>Video (echt cadeaumoment) + gouden doos + foto onder de kerstboom samen. Doosfoto's worden vervangen door goedgekeurde versies zonder strik.</div>
+    </div>
+    <div class="reveal">
+      <div class="eyebrow">Santa's wrapping service</div>
+      <h2>For the one who won't stop talking about <span class="gold">Ibiza.</span></h2>
+      <p class="lead" style="margin-top:14px">You know the type. Every story starts at Ushuaïa. Give them their island in our gold box, made to fit the game exactly. They lift the magnetic lid, and Ibiza is inside.</p>
+      <ul class="checks">
+        <li><span><b>Their places, by name</b>: Ushuaïa, Hï Ibiza, Blue Marlin, UNVRS, Nassau Beach</span></li>
+        <li><span><b>Gold box, made to fit</b>: magnetic lid, no wrapping paper needed · +€19,99 per board</span></li>
+        <li><span><b>Ships the next working day</b>, with tracking, so you know it's on time</span></li>
+      </ul>
+      <div class="deadline"><div class="cal"><b>DEC</b><span>16</span></div><p><b>Order by 16 December</b> for delivery before Christmas in the UK and EU. <b>We also ship outside Europe</b> (US, Canada, Australia, UAE and more): order as early as you can. Enter their address at checkout and we send it straight to them.</p></div>
+      <div class="qpick" role="group" aria-label="Number of boards"><button class="on" data-pq="1"><b>1 board</b><span>€89,99</span></button><button data-pq="2"><b>2 boards</b><span>€80 each</span></button><button data-pq="5"><b>5 boards</b><span>€75 each</span></button><button data-pq="10"><b>10 boards</b><span>€70 each</span></button></div>
+      <div class="btns qbtns">
+        <button class="cta goldbtn" data-add data-q="1" data-wrap="1" data-lbl="gold">🎁 1 board in the gold box · €109,98</button>
+        <button class="cta ghost" data-add data-q="1" data-lbl="plain">Just the board · €89,99</button>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="belt" aria-hidden="true"><span></span></div>
+
+<!-- CLUBS (avatar 4) -->
+<section class="sec" id="clubs">
+  <div class="wrap">
+    <div class="clubs-head reveal">
+      <div>
+        <div class="eyebrow">Own the island</div>
+        <h2>Your favourite clubs.<br><span class="grad-text">Now they're property.</span></h2>
+      </div>
+      <p class="lead">Every square is a place you've actually been. Buy them, trade them, build hotels on them. Tap a card to flip it.</p>
+    </div>
+    <div class="props" id="props"></div>
+    <div class="note" style="top:120px;right:20px"><b>"Staat mijn club erop?"</b>Clubfans willen namen zien. Kaartjes zijn klikbaar, dat houdt mensen langer op de pagina.</div>
+    <div class="clubs-photo reveal">
+      <div class="ph" style="aspect-ratio:1/1"><img src="img/site-monopoly-46.jpg" alt="Monopoly Ibiza board close-up" loading="lazy">
+        <div class="lbls show"><span class="lbl" style="left:6%;top:8%">Neon IBIZA artwork</span><span class="lbl" style="right:6%;bottom:30%">Real venue squares</span><span class="lbl" style="left:8%;bottom:8%">Collect M200 at GO</span></div>
+      </div>
+      <div class="ph" style="aspect-ratio:auto"><video src="vid/l-ushuaia.mp4" poster="img/poster-l-ushuaia.jpg" muted loop playsinline preload="none" data-auto></video>
+        <div class="lbls show"><span class="lbl" style="left:8%;top:8%">Ushuaïa Ibiza · M 320</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHANCE -->
+<section class="sec alt furtop" id="chance">
+  <div class="wrap chance-box">
+    <div class="reveal">
+      <div class="eyebrow">Even the cards are Ibiza</div>
+      <h2>Draw a Chance card.</h2>
+      <p class="lead" style="margin-top:12px">The Chance cards are written around the island's nightlife. Go on, take one.</p>
+      <ul class="checks">
+        <li><span><b>Ibiza-themed Chance cards</b>, not the standard ones</span></li>
+        <li><span><b>Exclusive artwork</b>: the sunset over Es Vedrà in the middle of the board</span></li>
+        <li><span><b>Classic Monopoly rules</b>, so everyone can play right away</span></li>
+      </ul>
+      <button class="cta ghost draw-btn" id="drawBtn" style="max-width:300px">Draw a card</button>
+      <p class="chance-note">Card texts from the edition itself.</p>
+    </div>
+    <div class="deck reveal" id="deck">
+      <div class="stack"></div><div class="stack"></div>
+      <div class="card3d" id="card3d">
+        <div class="cf"><small>IBIZA</small>CHANCE<small>?</small></div>
+        <div class="cb"><span class="t">CHANCE</span><span class="m" id="cardMsg">Advance to Hï Ibiza</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ISLAND / memories (avatar 3) -->
+<section class="sky" id="island">
+  <div class="layer"></div><div class="night"></div>
+  <div class="stars" id="stars"></div>
+  <div class="sun"></div>
+  <svg class="rock" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true"><path fill="#170D12" d="M0 150V118c120-6 260-4 420 0 70-30 120-78 190-92 50-10 80 30 110 46 40-30 70-40 110-22 40 18 60 50 120 66 170 4 330 2 490 2v32z"/></svg>
+  <div class="wrap">
+    <div class="reveal" style="text-align:center;max-width:720px;margin:0 auto">
+      <div class="eyebrow" style="color:#FFF1EA">From sunset to closing</div>
+      <h2>Missing Ibiza?<br>Bring the island home.</h2>
+      <p class="lead" style="margin:14px auto 0">The island is closed for winter. Your table isn't. Sunset at Es Vedrà, the beach clubs, the night that went on too long: it's all on one board.</p>
+    </div>
+    <div class="mem-grid">
+      <figure class="ph reveal"><img src="img/ai-01-terras-sunset.jpg" alt="Monopoly Ibiza at sunset" loading="lazy"><figcaption><span class="lbl" style="position:static;opacity:1;transform:none;display:inline-flex">Sunset at Es Vedrà</span></figcaption></figure>
+      <figure class="ph reveal"><video src="vid/l-party.mp4" poster="img/poster-l-party.jpg" muted loop playsinline preload="none" data-auto></video><figcaption><span class="lbl" style="position:static;opacity:1;transform:none;display:inline-flex">Own the night</span></figcaption></figure>
+      <figure class="ph reveal"><img src="img/ai-07-beachclub.jpg" alt="Monopoly Ibiza at a beach club" loading="lazy"><figcaption><span class="lbl" style="position:static;opacity:1;transform:none;display:inline-flex">Beach club days</span></figcaption></figure>
+      <figure class="ph reveal"><img src="img/ai-08-plank-herinnering.jpg" alt="Monopoly Ibiza on a shelf with holiday photos" loading="lazy"><figcaption><span class="lbl" style="position:static;opacity:1;transform:none;display:inline-flex">Next to your photos</span></figcaption></figure>
+    </div>
+  </div>
+  <div class="note" style="top:60px;left:30px"><b>Heimwee</b>Lucht kleurt van zonsondergang naar nacht terwijl je scrolt: het gevoel van een Ibiza-avond.</div>
+</section>
+
+<!-- CREW (avatar 2) -->
+<section class="sec alt furtop" id="crew">
+  <div class="wrap crew">
+    <div class="reveal" style="position:relative">
+      <div class="eyebrow">For your Ibiza crew</div>
+      <h2>Same crew. Same clubs.<br><span class="grad-text">Different game.</span></h2>
+      <p class="lead" style="margin-top:14px">You went as a group, so play as a group. Fight over Ushuaïa like it's 4am again. Split the board, or give everyone their own.</p>
+      <div class="splitter">
+        <div class="row"><span>Split one board with</span><b id="ppl">4 friends</b></div>
+        <input type="range" min="2" max="8" value="4" id="pplRange" aria-label="Number of friends">
+        <div class="row"><span class="big" id="ppp">€22,50<small> each</small></span><span style="text-align:right">Christmas gift<br><b style="color:var(--text)">€89,99</b> for the board</span></div>
+      </div>
+      <div class="note" style="bottom:-30px;right:0"><b>Samen één cadeau</b>Gedeeld door de groep is €89,99 een klein bedrag per persoon. Daarna de bundels voor wie meer wil.</div>
+    </div>
+    <div class="bundles reveal">
+      <div class="bundle"><img src="img/ai-09-duo-xmas.jpg" alt="Two Monopoly Ibiza boards" loading="lazy"><div class="in"><b>2 boards</b><span class="pp">€80,00 per board</span><span>€159,99 <s>€179,98</s></span><span style="font-size:13px;color:var(--muted)">One to keep, one to give.</span><button class="btn" data-add data-q="2">Choose 2 boards</button></div></div>
+      <div class="bundle"><img src="img/ai-10-vijf-xmas.jpg" alt="Five Monopoly Ibiza boards" loading="lazy"><div class="in"><b>5 boards</b><span class="pp">€75,00 per board</span><span>€374,99 <s>€449,95</s></span><span style="font-size:13px;color:var(--muted)">One for everyone in the group chat.</span><button class="btn" data-add data-q="5">Choose 5 boards</button></div></div>
+      <div class="bundle-wide"><span class="ic">10×</span><div><b>10 boards · €70,00 per board</b>€699,99 <s style="color:var(--dim)">€899,90</s> · for the office, the club or the whole villa.</div><button class="btn" data-add data-q="10">Choose 10 boards</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section class="sec" id="videos">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center">
+      <div class="eyebrow">Unboxed on camera</div>
+      <h2>"No way. They actually made this."</h2>
+      <p class="lead" style="margin:12px auto 0">Tap to watch with sound.</p>
+    </div>
+    <div class="vids">
+      <div class="vcard reveal" data-src="vid/ugc-LLM.P1.A1.UGC.2.1.O.mp4"><img src="img/poster-LLM.P1.A1.UGC.2.1.O.jpg" alt="" loading="lazy"><div class="pl"><i></i></div><div class="cap">"Ibiza is my favourite place in the world…"</div></div>
+      <div class="vcard reveal" data-src="vid/ugc-LLM.P1.A2.UGC.3.2.O.mp4"><img src="img/poster-LLM.P1.A2.UGC.3.2.O.jpg" alt="" loading="lazy"><div class="pl"><i></i></div><div class="cap">The birthday present reveal</div></div>
+      <div class="vcard reveal" data-src="vid/ugc-LLM.P1.A1.UGC.1.2.O.mp4"><img src="img/poster-LLM.P1.A1.UGC.1.2.O.jpg" alt="" loading="lazy"><div class="pl"><i></i></div><div class="cap">The Chance cards up close</div></div>
+      <div class="vcard reveal" data-src="vid/ugc-LLM.P1.A2.UGC.4.2.O.mp4"><img src="img/poster-LLM.P1.A2.UGC.4.2.O.jpg" alt="" loading="lazy"><div class="pl"><i></i></div><div class="cap">"Played Monopoly as a kid…"</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section class="sec alt furtop" id="compare">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center">
+      <div class="eyebrow">Compare</div>
+      <h2>Another souvenir vs. Monopoly Ibiza</h2>
+      <p class="lead" style="margin:12px auto 0">Both remind you of the island. Only one gets played every time the crew comes over.</p>
+    </div>
+    <div class="cmp">
+      <table class="t reveal">
+        <tr><th></th><th>Magnet, T-shirt, poster</th><th class="us">Monopoly Ibiza</th></tr>
+        <tr><td>Your places</td><td><span class="x">✕</span> "Ibiza" in big letters</td><td class="us"><span class="v">✓</span> Ushuaïa, Hï, Blue Marlin and more, by name</td></tr>
+        <tr><td>What you do with it</td><td><span class="x">✕</span> Look at it once</td><td class="us"><span class="v">✓</span> A whole night, again and again</td></tr>
+        <tr><td>With friends</td><td><span class="x">✕</span> Not really</td><td class="us"><span class="v">✓</span> Made for game night</td></tr>
+        <tr><td>Where to get it</td><td><span class="x">✕</span> Every shop at the airport</td><td class="us"><span class="v">✓</span> Limited Edition</td></tr>
+        <tr><td>As a gift</td><td><span class="x">✕</span> "Oh… thanks"</td><td class="us"><span class="v">✓</span> "No way. They made this?!"</td></tr>
+      </table>
+      <div class="reveal">
+        <div class="ph" style="aspect-ratio:1/1"><img src="img/site-monopoly-27.jpg" alt="Monopoly Ibiza board with money and cards" loading="lazy">
+          <div class="lbls show"><span class="lbl ok" style="left:6%;top:7%">Real club names</span><span class="lbl ok" style="right:6%;top:40%">Ibiza Chance cards</span><span class="lbl ok" style="left:8%;bottom:8%">Full game, not décor</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRESS -->
+<section class="sec" id="press">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center">
+      <div class="eyebrow">In the news</div>
+      <h2>The island's own Monopoly</h2>
+    </div>
+    <div class="press">
+      <a class="reveal" href="https://www.diariodeibiza.com/featured/ibiza-version-monopoly-details-exclusive-edition-game-inspired-white-isle/"><div class="src">Diario de Ibiza</div><div class="hl">The Ibiza version of Monopoly: details of the exclusive edition inspired by the White Isle</div><div class="dt">October 2024 · read the article →</div></a>
+      <a class="reveal" href="https://clubbingtv.com/monopoly-ibiza-bring-the-white-isle-to-your-living-room-transformez-votre-salon-en-ile-blanche/"><div class="src">Clubbing TV</div><div class="hl">Monopoly Ibiza: bring the White Isle to your living room</div><div class="dt">November 2024 · read the article →</div></a>
+      <a class="reveal" href="https://mrafter.party/news/monopoly-launches-official-ibiza-edition/"><div class="src">Mr. Afterparty</div><div class="hl">Monopoly launches official Ibiza edition</div><div class="dt">April 2025 · read the article →</div></a>
+    </div>
+    <div class="note" style="top:40px;right:20px"><b>Twijfel: is het echt?</b>Er zijn nog geen controleerbare reviews. Echte persartikelen doen hier het bewijswerk.</div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec alt furtop" id="faq">
+  <div class="wrap">
+    <h2 style="text-align:center" class="reveal">Questions</h2>
+    <div class="faq">
+      <details open><summary>Which places are on the board?</summary><p>The island's best-known clubs, beach clubs and restaurants, including Ushuaïa Ibiza, Hï Ibiza, Blue Marlin, UNVRS, Nassau Beach, BAHIA Talamanca, 1742 and Ibiza Padel Academy.</p></details>
+      <details><summary>Will it arrive before Christmas?</summary><p>Orders placed before 23:30 ship the next working day, and you get tracking by email. Order by 16 December for delivery before Christmas in the UK and EU. We also ship outside Europe, including the US, Canada, Australia and the UAE: please order as early as possible.</p></details>
+      <details><summary>Do you ship outside the EU?</summary><p>Yes. Besides the UK and the EU we ship worldwide, including the US, Canada, Australia and the UAE. Shipping costs are shown at checkout.</p></details>
+      <details><summary>Is it cheaper if I order more boards?</summary><p>Yes, the more boards, the lower the price per board: 1 board €89,99, 2 boards €159,99, 5 boards €374,99, 10 boards €699,99.</p></details>
+      <details><summary>What is the gold gift box?</summary><p>A glossy gold box with a magnetic lid (42,5 × 33,3 × 9,7 cm), big enough for the board. Tick the box at the top of the page or add it in your cart: €19,99 per board.</p></details>
+      <details><summary>Can you send it straight to the person I'm giving it to?</summary><p>Yes. Enter their address as the shipping address at checkout.</p></details>
+      <details><summary>What if something is wrong with my order?</summary><p>Email info@ibizaboardgame.com and our team will help you as soon as possible. See our refund policy for returns.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<div class="belt" aria-hidden="true"><span></span></div>
+<section class="sec final">
+  <div class="wrap split">
+    <div class="ph reveal"><img src="img/xmas-goldbox-fit.jpg" alt="Monopoly Ibiza in the gold gift box" loading="lazy"></div>
+    <div class="reveal">
+      <div class="eyebrow">Order in time for Christmas</div>
+      <h2>Put Ibiza<br>under the tree.</h2>
+      <div class="bigclock" id="bigClock"><div><b>--</b><span>days</span></div><div><b>--</b><span>hrs</span></div><div><b>--</b><span>min</span></div><div><b>--</b><span>sec</span></div></div>
+      <div class="qpick" role="group" aria-label="Number of boards"><button class="on" data-pq="1"><b>1 board</b><span>€89,99</span></button><button data-pq="2"><b>2 boards</b><span>€80 each</span></button><button data-pq="5"><b>5 boards</b><span>€75 each</span></button><button data-pq="10"><b>10 boards</b><span>€70 each</span></button></div>
+      <div class="btns qbtns">
+        <button class="cta white" data-add data-q="1" data-lbl="plain2">1 board · €89,99</button>
+        <button class="cta ghost" data-add data-q="1" data-wrap="1" data-lbl="gold2">1 board + gold box · €109,98</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 BoardPlanet Ltd · 71-75 Shelton Street, London. Monopoly® Ibiza is a registered trademark of Hasbro, Inc.<br>Preview of the Christmas page. Prices and delivery date to be confirmed.</div>
+</footer>
+
+<!-- cart drawer -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Cart">
+  <div class="dr-h"><b>Your cart</b><button id="closeCart" aria-label="Close"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="dr-lad"><span id="drLadTxt"></span><div class="bar"><i id="drLadBar"></i></div></div>
+  <div class="dr-body" id="drBody"></div>
+  <div class="dr-f">
+    <div class="tot"><span>Total</span><span id="drTot">€0,00</span></div>
+    <div class="sav" id="drSav"></div>
+    <button class="cta" id="checkout">Checkout</button>
+  </div>
+</aside>
+
+<div class="mbar" id="mbar"><button class="cta" id="mbarBtn">🎁 Get it for Christmas · €89,99</button></div>
+<div class="roll" id="roll"></div>
+<div class="toast" id="toast"></div>
+<button class="uitleg-btn" id="uitlegBtn">Uitleg</button>
+
+<script>
+/* altijd bovenaan openen: geen scroll-herstel, geen sprong naar #anker bij laden */
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+if(location.hash)history.replaceState(null,'',location.pathname+location.search);
+window.scrollTo(0,0);addEventListener('load',()=>window.scrollTo(0,0));
+(function(){
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const eur=n=>'€'+n.toFixed(2).replace('.',',');
+const PRICES={1:{now:89.99,was:89.99},2:{now:159.99,was:179.98},5:{now:374.99,was:449.95},10:{now:699.99,was:899.90}};
+const WRAP=19.99;
+let sel=1;
+
+/* ---------- gallery ---------- */
+const G=[
+ {t:'img',s:'img/site-monopoly-ibiza.jpg',labels:[['Limited Edition','left:6%;top:12%'],['Real Ibiza clubs','right:6%;bottom:30%'],['Custom tokens','right:8%;top:30%']]},
+ {t:'img',s:'img/xmas-goldbox-tree.jpg',labels:[['Optional gold gift box','left:6%;top:9%'],['Fits the game exactly','right:6%;bottom:14%']]},
+ {t:'vid',s:'vid/l-box.mp4',p:'img/poster-l-box.jpg'},
+ {t:'img',s:'img/site-monopoly-10.jpg',labels:[['Game night','left:6%;top:12%']]},
+ {t:'vid',s:'vid/l-dice.mp4',p:'img/poster-l-dice.jpg'},
+ {t:'img',s:'img/site-monopoly-46.jpg',labels:[['Neon IBIZA artwork','left:6%;top:9%'],['Real venues','right:6%;bottom:28%']]},
+ {t:'vid',s:'vid/l-play.mp4',p:'img/poster-l-play.jpg'},
+ {t:'img',s:'img/ai-03-kerstboom.jpg',labels:[['Under the tree','left:6%;top:9%']]}
+];
+const gm=$('#galMain'), th=$('#thumbs');
+G.forEach((g,i)=>{
+  let el;
+  if(g.t==='img'){el=document.createElement('img');el.src=g.s;el.alt='Monopoly Ibiza';if(i)el.loading='lazy';}
+  else{el=document.createElement('video');el.src=g.s;el.poster=g.p;el.muted=true;el.loop=true;el.playsInline=true;el.preload='none';}
+  el.dataset.i=i; gm.appendChild(el);
+  if(g.labels){const L=document.createElement('div');L.className='lbls';L.dataset.i=i;L.innerHTML=g.labels.map(l=>`<span class="lbl" style="${l[1]}">${l[0]}</span>`).join('');gm.appendChild(L);}
+  const b=document.createElement('button');b.className=g.t==='vid'?'play':'';b.innerHTML=`<img src="${g.t==='img'?g.s:g.p}" alt="">`;b.addEventListener('click',()=>show(i));th.appendChild(b);
+});
+function show(i){
+  gm.querySelectorAll('img,video').forEach(e=>{const on=+e.dataset.i===i;e.classList.toggle('on',on);if(e.tagName==='VIDEO'){on?e.play().catch(()=>{}):e.pause();}});
+  gm.querySelectorAll('.lbls').forEach(l=>l.classList.toggle('show',+l.dataset.i===i));
+  th.querySelectorAll('button').forEach((b,j)=>b.classList.toggle('on',j===i));
+}
+show(0);
+
+/* ---------- options ---------- */
+function setSel(q){
+  sel=q; $$('#opts .opt').forEach(o=>o.classList.toggle('on',+o.dataset.q===q));
+  const P=PRICES[q], w=$('#wrapChk').checked?WRAP*q:0;
+  $('#pNow').textContent=eur(P.now); $('#pWas').textContent=q===1?'':eur(P.was);
+  $('#pOff').textContent=q===1?'':'Save '+eur(P.was-P.now);
+  $('#ctaP').textContent=eur(P.now+w);
+  $('#pNote').textContent=(q===1?'More boards, lower price per board':`${eur(P.now/q)} per board`)+(w?` · + ${q} gold box${q>1?'es':''}`:'');
+  $('#addonRow').classList.toggle('on',!!w);
+}
+$('#wrapChk').addEventListener('change',()=>setSel(sel));
+$$('#opts .opt').forEach(o=>o.addEventListener('click',()=>setSel(+o.dataset.q)));
+
+/* ---------- cart ---------- */
+let cart=[]; // {q, wrap}
+const boards=()=>cart.reduce((a,c)=>a+c.q,0);
+function lineTotal(c){return PRICES[c.q].now+(c.wrap?WRAP*c.q:0)}
+function render(){
+  const n=boards();
+  const cn=$('#cartN'); cn.textContent=n; cn.classList.toggle('show',n>0);
+  // ladder
+  const pct=n>=10?100:n>=5?60+((n-5)/5)*38:n>=2?25+((n-2)/3)*30:n>=1?6:0;
+  if($('#ladFill'))$('#ladFill').style.transform=`scaleX(${pct/100})`; $('#drLadBar').style.transform=`scaleX(${pct/100})`;
+  $$('.ladder .mk').forEach(m=>m.classList.toggle('on',n>=+m.dataset.at));
+  let t;
+  if(n===0)t='<b>🎄 Christmas</b> · add 1 board to start';
+  else if(n<2)t='Add 1 more board for <b>€80,00 per board</b>';
+  else if(n<5)t=`<b>€80,00 per board unlocked</b> · ${5-n} more for <b>€75,00 per board</b>`;
+  else if(n<10)t=`<b>€75,00 per board unlocked</b> · ${10-n} more for <b>€70,00 per board</b>`;
+  else t='<b>Lowest price per board unlocked</b> 🎉';
+  if($('#tbText'))$('#tbText').innerHTML=t; $('#drLadTxt').innerHTML=t;
+  // body
+  const body=$('#drBody');
+  if(!cart.length){body.innerHTML='<div class="empty">Your cart is empty.<br>Ibiza is waiting.</div>';}
+  else{
+    body.innerHTML=cart.map((c,i)=>`<div class="line"><img src="img/${c.wrap?'goldbox-closed.jpg':'site-monopoly-ibiza-box.jpg'}" alt=""><div><b>${c.q} × Monopoly Ibiza</b><small>Limited Edition${c.wrap?` · ${c.q} gold gift box${c.q>1?'es':''}`:''}</small><button class="rm" data-rm="${i}">Remove</button></div><div class="p">${eur(lineTotal(c))}${c.q>1?`<s>${eur(PRICES[c.q].was+(c.wrap?WRAP*c.q:0))}</s>`:''}</div></div>`).join('');
+    if(!cart.some(c=>c.wrap)){body.insertAdjacentHTML('beforeend',`<div class="upsell"><img src="img/goldbox-closed.jpg" alt=""><div><b>Gift-ready in a gold box</b><br><span style="color:var(--muted)">+€19,99 per board · magnetic lid</span></div><button data-wrapup>Add</button></div>`);}
+    if(n===1){body.insertAdjacentHTML('beforeend',`<div class="upsell"><img src="img/ai-09-duo-xmas.jpg" alt=""><div><b>Second board for €70,00</b><br><span style="color:var(--muted)">One to keep, one to give.</span></div><button data-up>Add</button></div>`);}
+  }
+  const tot=cart.reduce((a,c)=>a+lineTotal(c),0), was=cart.reduce((a,c)=>a+PRICES[c.q].was+(c.wrap?WRAP*c.q:0),0);
+  $('#drTot').textContent=eur(tot); $('#drSav').textContent=was-tot>0.005?`You save ${eur(was-tot)} with the bundle price`:'';
+  body.querySelectorAll('[data-rm]').forEach(b=>b.addEventListener('click',()=>{cart.splice(+b.dataset.rm,1);render();}));
+  const up=body.querySelector('[data-up]'); if(up)up.addEventListener('click',()=>{const w=cart[0].wrap;cart=[{q:2,wrap:w}];render();toast('Upgraded to 2 boards');});
+  const wu=body.querySelector('[data-wrapup]'); if(wu)wu.addEventListener('click',()=>{cart.forEach(c=>c.wrap=true);render();});
+}
+function merge(q,wrap){
+  // combine into the best bundle price
+  const n=boards()+q, w=wrap||cart.some(c=>c.wrap);
+  cart=[];
+  let rest=n; while(rest>=10){cart.push({q:10,wrap:w});rest-=10;} while(rest>=5){cart.push({q:5,wrap:w});rest-=5;} if(rest>=2){cart.push({q:2,wrap:w});rest-=2;} while(rest>=2){cart.push({q:2,wrap:w});rest-=2;} if(rest===1)cart.push({q:1,wrap:w});
+}
+function openCart(){ $('#drawer').classList.add('on'); $('#scrim').classList.add('on'); }
+function closeCart(){ $('#drawer').classList.remove('on'); $('#scrim').classList.remove('on'); }
+$('#openCart').addEventListener('click',()=>{render();openCart();});
+$('#closeCart').addEventListener('click',closeCart); $('#scrim').addEventListener('click',closeCart);
+$('#checkout').addEventListener('click',()=>toast('Preview only · checkout goes to Shopify'));
+$$('[data-add]').forEach(b=>b.addEventListener('click',e=>{
+  const q=b.dataset.q?+b.dataset.q:sel, w=b.dataset.wrap?true:(b.id==='addBtn'&&$('#wrapChk').checked);
+  merge(q,w); render(); rollDice(b);
+  setTimeout(openCart,RM?0:850);
+}));
+$('#mbarBtn').addEventListener('click',()=>document.getElementById('buy').scrollIntoView({behavior:'smooth'}));
+
+/* ---------- dice roll + confetti ---------- */
+function rollDice(btn){
+  if(RM)return;
+  const r=btn.getBoundingClientRect(), box=$('#roll');
+  const cols=['#FF8A3D','#FF3E8A','#FFC65C','#36C9C6','#fff'];
+  for(let k=0;k<2;k++){
+    const d=document.createElement('div');d.className='die';d.innerHTML='<div class="fc"></div>';
+    d.style.left=(r.left+r.width/2-23)+'px';d.style.top=(r.top-10)+'px';box.appendChild(d);
+    const dx=(k?1:-1)*(60+Math.random()*60), dy=-(140+Math.random()*80);
+    d.animate([{transform:'translate(0,0) rotate(0)'},{transform:`translate(${dx}px,${dy}px) rotate(${360+Math.random()*360}deg)`,offset:.45},{transform:`translate(${dx*1.5}px,${dy*.2}px) rotate(${720+Math.random()*180}deg)`}],{duration:900,easing:'cubic-bezier(.2,.7,.4,1)'}).onfinish=()=>d.remove();
+  }
+  for(let k=0;k<26;k++){
+    const c=document.createElement('div');c.className='cfx';c.style.background=cols[k%cols.length];
+    c.style.left=(r.left+r.width/2)+'px';c.style.top=(r.top+r.height/2)+'px';box.appendChild(c);
+    const a=Math.random()*Math.PI*2, v=90+Math.random()*160;
+    c.animate([{transform:'translate(0,0) rotate(0)',opacity:1},{transform:`translate(${Math.cos(a)*v}px,${Math.sin(a)*v-90}px) rotate(${Math.random()*720}deg)`,opacity:1,offset:.6},{transform:`translate(${Math.cos(a)*v*1.2}px,${Math.sin(a)*v+120}px) rotate(${Math.random()*900}deg)`,opacity:0}],{duration:1100+Math.random()*500,easing:'cubic-bezier(.2,.7,.4,1)'}).onfinish=()=>c.remove();
+  }
+}
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2200);}
+
+/* ---------- countdown ---------- */
+const END=new Date('2026-12-16T23:59:59+01:00').getTime();
+const pad=n=>String(n).padStart(2,'0');
+function tick(){
+  let s=Math.max(0,Math.floor((END-Date.now())/1000));
+  const d=Math.floor(s/86400);s%=86400;const h=Math.floor(s/3600);s%=3600;const m=Math.floor(s/60);s%=60;
+  if($('#tbClock'))$('#tbClock').textContent=`${d}d ${pad(h)}:${pad(m)}:${pad(s)}`;
+  const b=$('#bigClock').querySelectorAll('b');b[0].textContent=pad(d);b[1].textContent=pad(h);b[2].textContent=pad(m);b[3].textContent=pad(s);
+}
+tick();setInterval(tick,1000);
+// ship day
+(function(){const n=new Date(),d=n.getDay(),late=n.getHours()*60+n.getMinutes()>=23*60+30;let txt='tomorrow';if(d===5||(d===4&&late)||d===6)txt='on Monday';$('#shipDay').textContent=txt;})();
+
+/* ---------- marquee ---------- */
+const V=['Ushuaïa Ibiza','Hï Ibiza','Blue Marlin','UNVRS','Nassau Beach','BAHIA Talamanca','1742','Ibiza Padel Academy'];
+const s=V.map(v=>`<span>${v}</span>`).join(''); $('#mq').innerHTML=s+s;
+
+/* ---------- property cards ---------- */
+const P=[
+ ['Ushuaïa Ibiza','#2E9E5B','M 320','The open-air stage you queued for. Now you collect the rent.'],
+ ['Hï Ibiza','#1C1C1C','Club','Build a hotel here and the whole table pays.'],
+ ['Blue Marlin','#2B6CB0','M 300','Daybeds, rosé and a sunset. Yours, if you land on it first.'],
+ ['UNVRS','#6B2FA0','Club','The newest club on the island, now the newest square on the board.'],
+ ['Nassau Beach','#D9822B','Beach club','Long lunch, longer afternoon. Charge them for every minute.'],
+ ['BAHIA Talamanca','#C53A6B','Restaurant','Dinner by the bay. Rent due at dessert.'],
+ ['1742','#9C6B2F','Restaurant','The table everyone wants. Only one player gets it.'],
+ ['Ibiza Padel Academy','#1E9AA6','Sport','For the morning after. Somebody has to own it.']
+];
+$('#props').innerHTML=P.map(p=>`<div class="prop reveal" style="--c:${p[1]}" tabindex="0" role="button" aria-label="${p[0]}"><div class="f"><div class="band"><small>TITLE DEED</small><b>${p[0]}</b></div><div class="body"><span class="k">On the board</span><span class="val">${p[2]}</span><span class="tap">Tap to flip ↻</span></div></div><div class="b"><b>${p[0]}</b><p>${p[3]}</p></div></div>`).join('');
+$$('.prop').forEach(c=>{const f=()=>c.classList.toggle('flip');c.addEventListener('click',f);c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f();}});});
+
+/* ---------- chance ---------- */
+const CARDS=['Advance to Hï Ibiza','You\'ve got a free VIP table at Ushuaïa','Collect M200 salary as you pass GO'];
+let ci=0, drawn=false;
+$('#drawBtn').addEventListener('click',()=>{
+  const c=$('#card3d');
+  if(drawn){c.classList.remove('drawn');drawn=false;setTimeout(()=>{ci=(ci+1)%CARDS.length;$('#cardMsg').textContent=CARDS[ci];c.classList.add('drawn');drawn=true;},RM?0:450);}
+  else{$('#cardMsg').textContent=CARDS[ci];c.classList.add('drawn');drawn=true;}
+  $('#drawBtn').textContent='Draw another card';
+});
+
+/* ---------- crew splitter ---------- */
+$('#pplRange').addEventListener('input',e=>{const n=+e.target.value;$('#ppl').textContent=n+' friends';$('#ppp').innerHTML=eur(89.99/n)+'<small> each</small>';});
+
+/* ---------- ugc videos ---------- */
+$$('.vcard').forEach(v=>v.addEventListener('click',()=>{
+  if(v.classList.contains('playing')){const vid=v.querySelector('video');vid.paused?vid.play():vid.pause();return;}
+  $$('.vcard.playing video').forEach(x=>x.pause());
+  const vid=document.createElement('video');vid.src=v.dataset.src;vid.playsInline=true;vid.controls=true;vid.autoplay=true;
+  v.appendChild(vid);v.classList.add('playing');vid.play().catch(()=>{vid.muted=true;vid.play();});
+}));
+
+/* ---------- auto loops in view ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!RM)v.play().catch(()=>{});}else v.pause();}),{threshold:.25});
+$$('video[data-auto]').forEach(v=>io.observe(v));
+
+/* ---------- reveal ---------- */
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target);}}),{threshold:.12});
+$$('.reveal').forEach((el,i)=>{el.style.transitionDelay=((i%4)*70)+'ms';ro.observe(el);});
+
+/* ---------- floating dice in BF band ---------- */
+const db=$('#diceBg');
+for(let i=0;i<46;i++){const d=document.createElement('span');d.style.left=(Math.random()*100)+'%';const z=2+Math.random()*5;d.style.width=d.style.height=z+'px';d.style.opacity=(.25+Math.random()*.6).toFixed(2);d.style.animationDuration=(5+Math.random()*7)+'s';d.style.animationDelay=(-Math.random()*12)+'s';db.appendChild(d);}
+
+/* ---------- sunset -> night on scroll ---------- */
+const st=$('#stars');for(let i=0;i<70;i++){const s=document.createElement('i');s.style.left=Math.random()*100+'%';s.style.top=Math.random()*70+'%';s.style.animationDelay=(-Math.random()*3)+'s';st.appendChild(s);}
+const sky=$('#island');
+function skyUpd(){
+  const r=sky.getBoundingClientRect(), vh=innerHeight;
+  let p=(vh-r.top)/(vh+r.height); p=Math.min(1,Math.max(0,p));
+  const k=Math.min(1,Math.max(0,(p-.2)/.6));
+  sky.style.setProperty('--n',k.toFixed(3)); sky.style.setProperty('--o',(1-k*.85).toFixed(3));
+  sky.style.setProperty('--sy',(12+k*70)+'%'); sky.style.setProperty('--so',(1-k).toFixed(3));
+}
+if(!RM){addEventListener('scroll',skyUpd,{passive:true});} skyUpd();
+
+/* ---------- chips active + mobile bar ---------- */
+const secs=['gift','clubs','chance','island','crew','videos','compare','faq'].map(id=>document.getElementById(id));
+const chipA=$$('.chips a');
+addEventListener('scroll',()=>{
+  const y=scrollY+innerHeight*.35; let cur=-1;
+  secs.forEach((s,i)=>{if(s.offsetTop<=y)cur=i;});
+  chipA.forEach((a,i)=>a.classList.toggle('on',i===cur));
+  const b=$('#buy').getBoundingClientRect(); $('#mbar').classList.toggle('show',b.bottom<0);
+},{passive:true});
+
+/* ---------- sneeuw ---------- */
+if(!RM){const sn=document.createElement('div');sn.className='snow';document.body.appendChild(sn);
+ for(let i=0;i<55;i++){const f=document.createElement('i');const z=2+Math.random()*4;f.style.width=f.style.height=z+'px';f.style.left=Math.random()*100+'%';f.style.opacity=(.25+Math.random()*.5).toFixed(2);f.style.animationDuration=(9+Math.random()*12)+'s';f.style.animationDelay=(-Math.random()*20)+'s';sn.appendChild(f);}}
+/* ---------- aantal borden in cadeau- en slotblok ---------- */
+document.querySelectorAll('.qpick').forEach(qp=>{const btns=qp.nextElementSibling.querySelectorAll('[data-lbl]');
+ const n=q=>q===1?'1 board':q+' boards';
+ qp.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{const q=+b.dataset.pq;qp.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  btns.forEach(x=>{x.dataset.q=q;const p=PRICES[q].now,g=p+WRAP*q,L=x.dataset.lbl;
+   x.textContent=L==='gold'?`🎁 ${n(q)} in the gold box · ${eur(g)}`:L==='plain'?(q===1?`Just the board · ${eur(p)}`:`Just the boards · ${eur(p)}`):L==='plain2'?`${n(q)} · ${eur(p)}`:`${n(q)} + gold box${q>1?'es':''} · ${eur(g)}`;});}));});
+/* ---------- gouden doos galerij ---------- */
+(function(){const box=document.getElementById('gbxMain'),its=[...box.querySelectorAll(':scope>img,:scope>video')],bs=[...document.querySelectorAll('#gbxThumbs button')];
+ bs.forEach((b,i)=>b.addEventListener('click',()=>{its.forEach((el,j)=>{el.classList.toggle('on',i===j);if(el.tagName==='VIDEO'){if(i===j){el.play().catch(()=>{});}else el.pause();}});bs.forEach((x,j)=>x.classList.toggle('on',i===j));box.classList.toggle('vid-on',its[i].tagName==='VIDEO');}));})();
+
+/* ---------- uitleg ---------- */
+$('#uitlegBtn').addEventListener('click',()=>{document.body.classList.toggle('uitleg');$('#uitlegBtn').textContent=document.body.classList.contains('uitleg')?'Uitleg uit':'Uitleg';});
+
+const setHH=()=>document.documentElement.style.setProperty('--hh',document.querySelector('header.site').offsetHeight+'px');setHH();addEventListener('resize',setHH);
+render();
+})();
+/* gift video */
+(()=>{const v=document.getElementById('giftVid'),b=document.getElementById('giftSnd');if(!v)return;
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}
+ new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){if(v.muted&&v.classList.contains('on')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)v.play().catch(()=>{});}else v.pause();}),{threshold:.3}).observe(v);
+ b.addEventListener('click',()=>{if(v.muted){v.muted=false;v.currentTime=0;v.play();b.textContent='🔇 Mute';}else{v.muted=true;b.textContent='🔊 Tap for sound';}});
+})();
+</script>
+</body>
+</html>
