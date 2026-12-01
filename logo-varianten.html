@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Kerstlogo varianten</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#14070A;--card:#1E0D12;--line:rgba(255,255,255,.12);--txt:#F6EDEE;--muted:#C9B5B9;--gold:#F4C04E}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:Poppins,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 6px}p.lead{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.hdr{height:150px;display:flex;align-items:center;justify-content:center;background:#170A0E;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.mob{height:90px}
+.mob .lg img{height:28px}
+.info{padding:14px 16px}.info b{font-size:16px}.info p{margin:4px 0 0;color:var(--muted);font-size:13.5px}
+.tag{display:inline-block;background:var(--gold);color:#3a2700;font-weight:800;font-size:12px;border-radius:6px;padding:2px 8px;margin-right:6px}
+.lg{position:relative;display:inline-block;line-height:0}
+.lg img{height:34px;display:block;position:relative;z-index:1}
+/* A muts + sneeuwrand (huidig) */
+.hat{position:absolute;z-index:3;pointer-events:none;filter:drop-shadow(0 2px 2px rgba(0,0,0,.35))}
+.A .hat{left:-14px;top:-15px;width:30px;transform:rotate(-22deg)}
+.mob .A .hat{width:24px;left:-11px;top:-12px}
+.snow{position:absolute;left:3px;right:3px;top:-3px;height:7px;z-index:2;background:#fff;border-radius:6px 6px 3px 3px;
+ -webkit-mask:radial-gradient(circle at 5px 7px,#000 4px,transparent 4.5px) 0 0/10px 7px repeat-x,linear-gradient(#000,#000) 0 0/100% 3px no-repeat;
+ mask:radial-gradient(circle at 5px 7px,#000 4px,transparent 4.5px) 0 0/10px 7px repeat-x,linear-gradient(#000,#000) 0 0/100% 3px no-repeat}
+/* B dikke sneeuwlaag, geen muts */
+.B .drift{position:absolute;left:-4px;width:calc(100% + 8px);top:-9px;height:14px;z-index:2;pointer-events:none}
+.mob .B .drift{top:-7px;height:11px}
+/* C lichtjesslinger */
+.C .lights{position:absolute;left:-10px;width:calc(100% + 20px);bottom:-22px;height:26px;z-index:2;pointer-events:none}
+.mob .C .lights{bottom:-17px;height:20px}
+.C .lights circle{animation:tw 1.6s infinite}
+.C .lights circle:nth-of-type(2n){animation-delay:.4s}.C .lights circle:nth-of-type(3n){animation-delay:.8s}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.35}}
+/* D muts rechts + hulst links */
+.D .hat{right:-14px;top:-15px;width:30px;transform:scaleX(-1) rotate(-22deg)}
+.mob .D .hat{width:24px;right:-11px;top:-12px}
+.D .holly{position:absolute;left:-16px;bottom:-12px;width:30px;z-index:3;pointer-events:none}
+.mob .D .holly{width:24px;left:-13px;bottom:-10px}
+/* E goud */
+.E{padding:6px;border-radius:6px;background:linear-gradient(135deg,#FFE08A,#C8962B 45%,#FFE9A8 60%,#B9821F);box-shadow:0 0 18px rgba(244,192,78,.45)}
+.mob .E{padding:4px}
+.E .star{position:absolute;right:-12px;top:-14px;width:26px;z-index:3;filter:drop-shadow(0 0 6px rgba(255,224,138,.9));animation:sp 2.4s infinite}
+.mob .E .star{width:20px;right:-9px;top:-11px}
+@keyframes sp{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.15) rotate(15deg)}}
+/* F muts + vallende sneeuw */
+.F .hat{left:-14px;top:-15px;width:30px;transform:rotate(-22deg)}
+.mob .F .hat{width:24px;left:-11px;top:-12px}
+.flakes{position:absolute;inset:0;pointer-events:none}
+.flakes i{position:absolute;top:-8px;width:5px;height:5px;border-radius:50%;background:#fff;opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(170px)}}
+</style></head><body><div class="wrap">
+<h1>Kerstlogo: 6 varianten</h1>
+<p class="lead">Elke variant staat op desktop-formaat (groot) en mobiel-formaat (klein). A staat nu live op de pagina.</p>
+<div class="grid" id="grid"></div>
+</div>
+<script>
+const HAT='<svg class="hat" viewBox="0 0 64 56" aria-hidden="true"><path d="M8 44C10 24 22 8 40 8c8 0 14 6 16 14l-8 4c-2-5-5-8-9-8-9 0-16 12-17 26z" fill="#E3202F"/><path d="M10 46c-4-2-4-8 1-9 12-3 32-3 44 0 5 1 5 7 1 9-14 3-32 3-46 0z" fill="#fff"/><circle cx="54" cy="26" r="7" fill="#fff"/></svg>';
+const DRIFT='<svg class="drift" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14V9C6 4 12 6 18 5s10-4 18-3 12 5 20 4 10-5 19-5 12 4 20 4 11-5 19-5 13 5 21 4 10-4 18-4 12 4 19 4 10-3 13-1 6 2 15 3v6z" fill="#fff"/><path d="M0 9C6 4 12 6 18 5s10-4 18-3 12 5 20 4 10-5 19-5 12 4 20 4 11-5 19-5 13 5 21 4 10-4 18-4 12 4 19 4 10-3 13-1 6 2 15 3" fill="none" stroke="#DCE6F0" stroke-width="1.2"/></svg>';
+function lights(){let s='<svg class="lights" viewBox="0 0 220 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 4 Q27 20 55 4 T110 4 T165 4 T220 4" fill="none" stroke="#2F5A2F" stroke-width="1.6"/>';
+ const c=['#FF3B3B','#FFD24A','#3BD16F','#4AB3FF'];for(let i=0;i<9;i++){const x=12+i*24.5,t=(x%55)/55,y=4+16*Math.sin(Math.PI*t)*.95;s+=`<circle cx="${x}" cy="${y+4}" r="3.6" fill="${c[i%4]}"/>`;}return s+'</svg>';}
+const HOLLY='<svg class="holly" viewBox="0 0 40 32" aria-hidden="true"><path d="M4 20c4-2 6-7 4-11 4 1 8-1 10-4 1 4 5 7 9 6-3 3-3 8 0 11-4-1-8 1-10 4-1-4-5-6-9-6z" fill="#1E7A3A"/><path d="M20 22c3-3 8-4 12-2-2-4 0-8 3-10-4 0-7-3-8-7-2 4-6 5-10 4 2 4 1 9-2 11z" fill="#27924A"/><circle cx="18" cy="20" r="3.6" fill="#D7182C"/><circle cx="23" cy="23" r="3.6" fill="#E3202F"/><circle cx="16" cy="25" r="3.4" fill="#B5101F"/></svg>';
+const STAR='<svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 8.4H23l-6.8 5 2.6 8.4L12 17.8 5.2 22.8l2.6-8.4L1 9.4h8.4z" fill="#FFE08A"/></svg>';
+const SNOW='<i class="snow"></i>';
+const V=[
+ ['A','Muts + sneeuwrand','Zoals nu live: kerstmuts linksboven, dun randje sneeuw.',HAT+SNOW],
+ ['B','Sneeuwlaag','Geen muts, een dikke laag sneeuw op het logo. Rustig en strak.',DRIFT],
+ ['C','Lichtjesslinger','Gekleurde kerstlampjes die onder het logo hangen en twinkelen.',lights()],
+ ['D','Muts rechts + hulst','Muts op de rechterhoek, hulsttakje met besjes linksonder.',HAT+HOLLY],
+ ['E','Gouden lijst + ster','Logo in een gouden kader (past bij de gouden doos) met fonkelende ster.',STAR],
+ ['F','Muts + vallende sneeuw','Muts linksboven en zachte sneeuwvlokjes in de hele header.',HAT,true],
+];
+const logo=(k,extra)=>`<span class="lg ${k}"><img src="img/logo.png" alt="Monopoly">${extra}</span>`;
+const flakes=()=>{let s='<div class="flakes">';for(let i=0;i<22;i++)s+=`<i style="left:${Math.random()*100}%;animation-duration:${4+Math.random()*5}s;animation-delay:${-Math.random()*8}s;transform:scale(${.5+Math.random()})"></i>`;return s+'</div>';};
+document.getElementById('grid').innerHTML=V.map(([k,t,d,x,f])=>`<div class="card"><div class="hdr">${f?flakes():''}${logo(k,x)}</div><div class="hdr mob">${f?flakes():''}${logo(k,x)}</div><div class="info"><span class="tag">${k}</span><b>${t}</b><p>${d}</p></div></div>`).join('');
+</script>
+</body></html>
