@@ -518,13 +518,6 @@ body.uitleg .note{display:block}
 </header>
 
 <!-- BF band -->
-<div class="bfband">
-  <div class="dice-bg" id="diceBg"></div>
-  <div class="wrap">
-    <svg class="hat" viewBox="0 0 64 56" aria-hidden="true"><path d="M8 44C10 24 22 8 40 8c8 0 14 6 16 14l-8 4c-2-5-5-8-9-8-9 0-16 12-17 26z" fill="#E3202F"/><path d="M10 46c-4-2-4-8 1-9 12-3 32-3 44 0 5 1 5 7 1 9-14 3-32 3-46 0z" fill="#fff"/><circle cx="54" cy="26" r="7" fill="#fff"/></svg><div class="neon">Put Ibiza under the tree</div>
-    <div class="sub">Order by <b>16 December</b> for delivery before Christmas · we ship to the UK, EU <b>and worldwide</b></div>
-  </div>
-</div>
 
 <div class="wrap crumb"><a href="#top">Home</a> / <a href="#buy">Order Now</a> / Official Monopoly Ibiza</div>
 
@@ -873,7 +866,7 @@ show(0);
 function setSel(q){
   sel=q; $$('#opts .opt').forEach(o=>o.classList.toggle('on',+o.dataset.q===q));
   const P=PRICES[q], w=$('#wrapChk').checked?WRAP*q:0;
-  $('#pNow').textContent=eur(P.now); $('#pWas').textContent=q===1?'':eur(P.was);
+  $('#pNow').textContent=eur(P.now+w); $('#pWas').textContent=q===1?'':eur(P.was+w);
   $('#pOff').textContent=q===1?'':'Save '+eur(P.was-P.now);
   $('#ctaP').textContent=eur(P.now+w);
   $('#pNote').textContent=(q===1?'More boards, lower price per board':`${eur(P.now/q)} per board`)+(w?` · + ${q} gold box${q>1?'es':''}`:'');
@@ -1014,7 +1007,7 @@ $$('.reveal').forEach((el,i)=>{el.style.transitionDelay=((i%4)*70)+'ms';ro.obser
 
 /* ---------- floating dice in BF band ---------- */
 const db=$('#diceBg');
-for(let i=0;i<46;i++){const d=document.createElement('span');d.style.left=(Math.random()*100)+'%';const z=2+Math.random()*5;d.style.width=d.style.height=z+'px';d.style.opacity=(.25+Math.random()*.6).toFixed(2);d.style.animationDuration=(5+Math.random()*7)+'s';d.style.animationDelay=(-Math.random()*12)+'s';db.appendChild(d);}
+if(db)for(let i=0;i<46;i++){const d=document.createElement('span');d.style.left=(Math.random()*100)+'%';const z=2+Math.random()*5;d.style.width=d.style.height=z+'px';d.style.opacity=(.25+Math.random()*.6).toFixed(2);d.style.animationDuration=(5+Math.random()*7)+'s';d.style.animationDelay=(-Math.random()*12)+'s';db.appendChild(d);}
 
 /* ---------- sunset -> night on scroll ---------- */
 const st=$('#stars');for(let i=0;i<70;i++){const s=document.createElement('i');s.style.left=Math.random()*100+'%';s.style.top=Math.random()*70+'%';s.style.animationDelay=(-Math.random()*3)+'s';st.appendChild(s);}
