@@ -605,10 +605,10 @@ body.uitleg .note{display:block}
         <li><span><b>Ships the next working day</b>, with tracking, so you know it's on time</span></li>
       </ul>
       <div class="deadline"><div class="cal"><b>DEC</b><span>16</span></div><p><b>Order by 16 December</b> for delivery before Christmas in the UK and EU. <b>We also ship outside Europe</b> (US, Canada, Australia, UAE and more): order as early as you can. Enter their address at checkout and we send it straight to them.</p></div>
-      <div class="qpick" role="group" aria-label="Number of boards"><button class="on" data-pq="1"><b>1 board</b><span>€89,99</span></button><button data-pq="2"><b>2 boards</b><span>€80 each</span></button><button data-pq="5"><b>5 boards</b><span>€75 each</span></button><button data-pq="10"><b>10 boards</b><span>€70 each</span></button></div>
+      <div class="qpick" role="group" aria-label="Number of boards"><button class="on" data-pq="1"><b>1 board</b></button><button data-pq="2"><b>2 boards</b></button><button data-pq="5"><b>5 boards</b></button><button data-pq="10"><b>10 boards</b></button></div>
       <div class="btns qbtns">
-        <button class="cta goldbtn" data-add data-q="1" data-wrap="1" data-lbl="gold">🎁 1 board in the gold box · €109,98</button>
-        <button class="cta ghost" data-add data-q="1" data-lbl="plain">Just the board · €89,99</button>
+        <button class="cta goldbtn" data-go data-q="1" data-wrap="1" data-lbl="gold">🎁 1 board in the gold box</button>
+        <button class="cta ghost" data-go data-q="1" data-lbl="plain">Just the board</button>
       </div>
     </div>
   </div>
@@ -1039,7 +1039,9 @@ document.querySelectorAll('.qpick').forEach(qp=>{const btns=qp.nextElementSiblin
  const n=q=>q===1?'1 board':q+' boards';
  qp.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{const q=+b.dataset.pq;qp.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
   btns.forEach(x=>{x.dataset.q=q;const p=PRICES[q].now,g=p+WRAP*q,L=x.dataset.lbl;
-   x.textContent=L==='gold'?`🎁 ${n(q)} in the gold box · ${eur(g)}`:L==='plain'?(q===1?`Just the board · ${eur(p)}`:`Just the boards · ${eur(p)}`):L==='plain2'?`${n(q)} · ${eur(p)}`:`${n(q)} + gold box${q>1?'es':''} · ${eur(g)}`;});}));});
+   x.textContent=L==='gold'?`🎁 ${n(q)} in the gold box`:L==='plain'?(q===1?'Just the board':'Just the boards'):L==='plain2'?`${n(q)} · ${eur(p)}`:`${n(q)} + gold box${q>1?'es':''} · ${eur(g)}`;});}));});
+/* ---------- cadeaublok: geen prijs, door naar koopblok ---------- */
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{const q=+b.dataset.q;$('#wrapChk').checked=!!b.dataset.wrap;setSel(q);$('#buy').scrollIntoView({behavior:'smooth',block:'start'});}));
 /* ---------- gouden doos galerij ---------- */
 (function(){const box=document.getElementById('gbxMain'),its=[...box.querySelectorAll(':scope>img,:scope>video')],bs=[...document.querySelectorAll('#gbxThumbs button')];
  bs.forEach((b,i)=>b.addEventListener('click',()=>{its.forEach((el,j)=>{el.classList.toggle('on',i===j);if(el.tagName==='VIDEO'){if(i===j){el.play().catch(()=>{});}else el.pause();}});bs.forEach((x,j)=>x.classList.toggle('on',i===j));box.classList.toggle('vid-on',its[i].tagName==='VIDEO');}));})();
