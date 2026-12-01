@@ -1,0 +1,498 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - button "Menu" [ref=e6] [cursor=pointer]
+      - link [ref=e9] [cursor=pointer]:
+        - /url: "#top"
+        - img "Monopoly" [ref=e10]
+      - generic [ref=e11]:
+        - button "Account" [ref=e12] [cursor=pointer]
+        - button "Cart" [ref=e16] [cursor=pointer]:
+          - generic: "0"
+  - generic [ref=e20]:
+    - link "Home" [ref=e21] [cursor=pointer]:
+      - /url: "#top"
+    - text: /
+    - link "Order Now" [ref=e22] [cursor=pointer]:
+      - /url: "#buy"
+    - text: / Official Monopoly Ibiza
+  - generic [ref=e23]:
+    - generic [ref=e24]:
+      - generic [ref=e25]:
+        - generic [ref=e26]: 🎅 Santa's favourite gift
+        - img "Monopoly Ibiza" [ref=e27]
+        - generic:
+          - generic: Limited Edition
+          - generic: Real Ibiza clubs
+          - generic: Custom tokens
+        - img "Monopoly Ibiza" [ref=e28]
+        - generic:
+          - generic: Optional gold gift box
+          - generic: Fits the game exactly
+        - img "Monopoly Ibiza" [ref=e30]
+        - generic: Game night
+        - img "Monopoly Ibiza" [ref=e32]
+        - generic:
+          - generic: Neon IBIZA artwork
+          - generic: Real venues
+        - img "Monopoly Ibiza" [ref=e34]
+        - generic: Under the tree
+      - generic [ref=e35]:
+        - button [ref=e36] [cursor=pointer]
+        - button [ref=e37] [cursor=pointer]
+        - button [ref=e38] [cursor=pointer]
+        - button [ref=e39] [cursor=pointer]
+        - button [ref=e40] [cursor=pointer]
+        - button [ref=e41] [cursor=pointer]
+        - button [ref=e42] [cursor=pointer]
+        - button [ref=e43] [cursor=pointer]
+    - generic [ref=e44]:
+      - generic [ref=e45]: Christmas · order by 16 Dec for delivery before Christmas
+      - heading "Official Monopoly Ibiza" [level=1] [ref=e47]
+      - paragraph [ref=e48]: Buy Ushuaïa. Build hotels on Hï Ibiza. Charge rent at Blue Marlin. The Limited Edition board with the island's real clubs, beach spots and restaurants.
+      - generic [ref=e49]:
+        - generic [ref=e50]: ✦ Limited Edition
+        - generic [ref=e51]: ✦ Ibiza Chance cards
+        - generic [ref=e52]: ✦ Optional gold gift box
+      - generic [ref=e53]: €89,99
+      - generic [ref=e55]: More boards, lower price per board
+      - generic [ref=e56]:
+        - button "1 × Monopoly Ibiza For you, or one very lucky person €89,99" [ref=e57] [cursor=pointer]:
+          - generic [ref=e59]:
+            - text: 1 × Monopoly Ibiza
+            - generic [ref=e60]: For you, or one very lucky person
+          - generic [ref=e61]: €89,99
+        - button "Most popular 2 × Monopoly Ibiza One to keep, one to give · €80,00 per board €159,99 €179,98" [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: Most popular
+          - generic [ref=e65]:
+            - text: 2 × Monopoly Ibiza
+            - generic [ref=e66]: One to keep, one to give · €80,00 per board
+          - generic [ref=e67]:
+            - text: €159,99
+            - generic [ref=e68]: €179,98
+        - button "5 × Monopoly Ibiza The whole crew · €75,00 per board €374,99 €449,95" [ref=e69] [cursor=pointer]:
+          - generic [ref=e71]:
+            - text: 5 × Monopoly Ibiza
+            - generic [ref=e72]: The whole crew · €75,00 per board
+          - generic [ref=e73]:
+            - text: €374,99
+            - generic [ref=e74]: €449,95
+        - button "10 × Monopoly Ibiza Family, team or villa · €70,00 per board €699,99 €899,90" [ref=e75] [cursor=pointer]:
+          - generic [ref=e77]:
+            - text: 10 × Monopoly Ibiza
+            - generic [ref=e78]: Family, team or villa · €70,00 per board
+          - generic [ref=e79]:
+            - text: €699,99
+            - generic [ref=e80]: €899,90
+      - generic [ref=e81] [cursor=pointer]:
+        - checkbox "Gold magnetic gift box Gift-ready in a gold box Made to fit the game exactly · magnetic lid · per board +€19,99" [ref=e82]
+        - img "Gold magnetic gift box" [ref=e83]
+        - generic [ref=e84]:
+          - text: Gift-ready in a gold box
+          - generic [ref=e85]: Made to fit the game exactly · magnetic lid · per board
+        - generic [ref=e86]: +€19,99
+      - button "🎁 Add to cart · €89,99" [ref=e87] [cursor=pointer]:
+        - text: 🎁 Add to cart ·
+        - generic [ref=e88]: €89,99
+      - generic [ref=e89]: Order before 23:30 and we ship it tomorrow. Tracking by email.
+      - generic [ref=e92]:
+        - generic [ref=e93]: Limited Edition
+        - generic [ref=e97]: Ships next working day
+        - generic [ref=e102]: Refund policy
+        - generic [ref=e106]: Secure checkout
+      - generic [ref=e109]:
+        - generic [ref=e110]: Apple Pay
+        - generic [ref=e111]: PayPal
+        - generic [ref=e112]: AMEX
+        - generic [ref=e113]: VISA
+        - generic [ref=e114]: Mastercard
+        - generic [ref=e115]: Bancontact
+  - generic [ref=e117]:
+    - generic [ref=e118]: Ushuaïa Ibiza
+    - generic [ref=e119]: Hï Ibiza
+    - generic [ref=e120]: Blue Marlin
+    - generic [ref=e121]: UNVRS
+    - generic [ref=e122]: Nassau Beach
+    - generic [ref=e123]: BAHIA Talamanca
+    - generic [ref=e124]: "1742"
+    - generic [ref=e125]: Ibiza Padel Academy
+    - generic [ref=e126]: Ushuaïa Ibiza
+    - generic [ref=e127]: Hï Ibiza
+    - generic [ref=e128]: Blue Marlin
+    - generic [ref=e129]: UNVRS
+    - generic [ref=e130]: Nassau Beach
+    - generic [ref=e131]: BAHIA Talamanca
+    - generic [ref=e132]: "1742"
+    - generic [ref=e133]: Ibiza Padel Academy
+  - navigation [ref=e134]:
+    - generic [ref=e135]:
+      - link "Gift & gold box" [ref=e136] [cursor=pointer]:
+        - /url: "#gift"
+      - link "The clubs" [ref=e137] [cursor=pointer]:
+        - /url: "#clubs"
+      - link "Chance cards" [ref=e138] [cursor=pointer]:
+        - /url: "#chance"
+      - link "Missing Ibiza?" [ref=e139] [cursor=pointer]:
+        - /url: "#island"
+      - link "Your crew" [ref=e140] [cursor=pointer]:
+        - /url: "#crew"
+      - link "Videos" [ref=e141] [cursor=pointer]:
+        - /url: "#videos"
+      - link "Compare" [ref=e142] [cursor=pointer]:
+        - /url: "#compare"
+      - link "Questions" [ref=e143] [cursor=pointer]:
+        - /url: "#faq"
+  - generic [ref=e147]:
+    - generic [ref=e148]:
+      - generic [ref=e149]:
+        - generic [ref=e151]:
+          - generic [ref=e152]: gold box
+          - text: €19,99
+          - generic [ref=e153]: per board
+        - img "Monopoly Ibiza in the gold gift box under the Christmas tree" [ref=e154]
+        - img "Monopoly Ibiza under the Christmas tree" [ref=e156]
+      - generic [ref=e157]:
+        - button "Gold box under the tree" [ref=e158] [cursor=pointer]
+        - button "Gift video" [ref=e159] [cursor=pointer]
+        - button "Under the tree" [ref=e160] [cursor=pointer]
+    - generic [ref=e161]:
+      - generic [ref=e162]: Santa's wrapping service
+      - heading "For the one who won't stop talking about Ibiza." [level=2] [ref=e163]
+      - paragraph [ref=e164]: You know the type. Every story starts at Ushuaïa. Give them their island in our gold box, made to fit the game exactly. They lift the magnetic lid, and Ibiza is inside.
+      - list [ref=e165]:
+        - listitem [ref=e166]:
+          - generic [ref=e167]: "Their places, by name: Ushuaïa, Hï Ibiza, Blue Marlin, UNVRS, Nassau Beach"
+        - listitem [ref=e168]:
+          - generic [ref=e169]: "Gold box, made to fit: magnetic lid, no wrapping paper needed · +€19,99 per board"
+        - listitem [ref=e170]:
+          - generic [ref=e171]: Ships the next working day, with tracking, so you know it's on time
+      - generic [ref=e172]:
+        - generic [ref=e173]:
+          - generic [ref=e174]: DEC
+          - text: "16"
+        - paragraph [ref=e175]: "Order by 16 December for delivery before Christmas in the UK and EU. We also ship outside Europe (US, Canada, Australia, UAE and more): order as early as you can. Enter their address at checkout and we send it straight to them."
+      - group "Number of boards" [ref=e176]:
+        - button "1 board" [ref=e177] [cursor=pointer]
+        - button "2 boards" [ref=e179] [cursor=pointer]
+        - button "5 boards" [ref=e181] [cursor=pointer]
+        - button "10 boards" [ref=e183] [cursor=pointer]
+      - generic [ref=e185]:
+        - button "🎁 1 board in the gold box" [ref=e186] [cursor=pointer]
+        - button "Just the board" [ref=e187] [cursor=pointer]
+  - generic [ref=e191]:
+    - generic [ref=e192]:
+      - generic [ref=e193]:
+        - generic [ref=e194]: Own the island
+        - heading "Your favourite clubs. Now they're property." [level=2] [ref=e195]: Your favourite clubs.Now they're property.
+      - paragraph [ref=e196]: Every square is a place you've actually been. Buy them, trade them, build hotels on them. Tap a card to flip it.
+    - generic [ref=e197]:
+      - button "Ushuaïa Ibiza" [ref=e198] [cursor=pointer]:
+        - generic [ref=e199]:
+          - generic [ref=e200]:
+            - generic [ref=e201]: TITLE DEED
+            - generic [ref=e202]: Ushuaïa Ibiza
+          - generic [ref=e203]:
+            - generic [ref=e204]: On the board
+            - generic [ref=e205]: M 320
+            - generic [ref=e206]: Tap to flip ↻
+        - generic [ref=e207]:
+          - generic [ref=e208]: Ushuaïa Ibiza
+          - paragraph [ref=e209]: The open-air stage you queued for. Now you collect the rent.
+      - button "Hï Ibiza" [ref=e210] [cursor=pointer]:
+        - generic [ref=e211]:
+          - generic [ref=e212]:
+            - generic [ref=e213]: TITLE DEED
+            - generic [ref=e214]: Hï Ibiza
+          - generic [ref=e215]:
+            - generic [ref=e216]: On the board
+            - generic [ref=e217]: Club
+            - generic [ref=e218]: Tap to flip ↻
+        - generic [ref=e219]:
+          - generic [ref=e220]: Hï Ibiza
+          - paragraph [ref=e221]: Build a hotel here and the whole table pays.
+      - button "Blue Marlin" [ref=e222] [cursor=pointer]:
+        - generic [ref=e223]:
+          - generic [ref=e224]:
+            - generic [ref=e225]: TITLE DEED
+            - generic [ref=e226]: Blue Marlin
+          - generic [ref=e227]:
+            - generic [ref=e228]: On the board
+            - generic [ref=e229]: M 300
+            - generic [ref=e230]: Tap to flip ↻
+        - generic [ref=e231]:
+          - generic [ref=e232]: Blue Marlin
+          - paragraph [ref=e233]: Daybeds, rosé and a sunset. Yours, if you land on it first.
+      - button "UNVRS" [ref=e234] [cursor=pointer]:
+        - generic [ref=e235]:
+          - generic [ref=e236]:
+            - generic [ref=e237]: TITLE DEED
+            - generic [ref=e238]: UNVRS
+          - generic [ref=e239]:
+            - generic [ref=e240]: On the board
+            - generic [ref=e241]: Club
+            - generic [ref=e242]: Tap to flip ↻
+        - generic [ref=e243]:
+          - generic [ref=e244]: UNVRS
+          - paragraph [ref=e245]: The newest club on the island, now the newest square on the board.
+      - button "Nassau Beach" [ref=e246] [cursor=pointer]:
+        - generic [ref=e247]:
+          - generic [ref=e248]:
+            - generic [ref=e249]: TITLE DEED
+            - generic [ref=e250]: Nassau Beach
+          - generic [ref=e251]:
+            - generic [ref=e252]: On the board
+            - generic [ref=e253]: Beach club
+            - generic [ref=e254]: Tap to flip ↻
+        - generic [ref=e255]:
+          - generic [ref=e256]: Nassau Beach
+          - paragraph [ref=e257]: Long lunch, longer afternoon. Charge them for every minute.
+      - button "BAHIA Talamanca" [ref=e258] [cursor=pointer]:
+        - generic [ref=e259]:
+          - generic [ref=e260]:
+            - generic [ref=e261]: TITLE DEED
+            - generic [ref=e262]: BAHIA Talamanca
+          - generic [ref=e263]:
+            - generic [ref=e264]: On the board
+            - generic [ref=e265]: Restaurant
+            - generic [ref=e266]: Tap to flip ↻
+        - generic [ref=e267]:
+          - generic [ref=e268]: BAHIA Talamanca
+          - paragraph [ref=e269]: Dinner by the bay. Rent due at dessert.
+      - button "1742" [ref=e270] [cursor=pointer]:
+        - generic [ref=e271]:
+          - generic [ref=e272]:
+            - generic [ref=e273]: TITLE DEED
+            - generic [ref=e274]: "1742"
+          - generic [ref=e275]:
+            - generic [ref=e276]: On the board
+            - generic [ref=e277]: Restaurant
+            - generic [ref=e278]: Tap to flip ↻
+        - generic [ref=e279]:
+          - generic [ref=e280]: "1742"
+          - paragraph [ref=e281]: The table everyone wants. Only one player gets it.
+      - button "Ibiza Padel Academy" [ref=e282] [cursor=pointer]:
+        - generic [ref=e283]:
+          - generic [ref=e284]:
+            - generic [ref=e285]: TITLE DEED
+            - generic [ref=e286]: Ibiza Padel Academy
+          - generic [ref=e287]:
+            - generic [ref=e288]: On the board
+            - generic [ref=e289]: Sport
+            - generic [ref=e290]: Tap to flip ↻
+        - generic [ref=e291]:
+          - generic [ref=e292]: Ibiza Padel Academy
+          - paragraph [ref=e293]: For the morning after. Somebody has to own it.
+    - generic [ref=e294]:
+      - generic [ref=e295]:
+        - img "Monopoly Ibiza board close-up" [ref=e296]
+        - generic:
+          - generic: Neon IBIZA artwork
+          - generic: Real venue squares
+          - generic: Collect M200 at GO
+      - generic [ref=e297]: Ushuaïa Ibiza · M 320
+  - generic [ref=e300]:
+    - generic [ref=e301]:
+      - generic [ref=e302]: Even the cards are Ibiza
+      - heading "Draw a Chance card." [level=2] [ref=e303]
+      - paragraph [ref=e304]: The Chance cards are written around the island's nightlife. Go on, take one.
+      - list [ref=e305]:
+        - listitem [ref=e306]:
+          - generic [ref=e307]: Ibiza-themed Chance cards, not the standard ones
+        - listitem [ref=e308]:
+          - generic [ref=e309]: "Exclusive artwork: the sunset over Es Vedrà in the middle of the board"
+        - listitem [ref=e310]:
+          - generic [ref=e311]: Classic Monopoly rules, so everyone can play right away
+      - button "Draw a card" [ref=e312] [cursor=pointer]
+      - paragraph [ref=e313]: Card texts from the edition itself.
+    - generic [ref=e317]:
+      - generic [ref=e318]:
+        - generic [ref=e319]: IBIZA
+        - text: CHANCE
+        - generic [ref=e320]: "?"
+      - generic [ref=e321]:
+        - generic [ref=e322]: CHANCE
+        - generic [ref=e323]: Advance to Hï Ibiza
+  - generic [ref=e401]:
+    - generic [ref=e402]:
+      - generic [ref=e403]: From sunset to closing
+      - heading "Missing Ibiza? Bring the island home." [level=2] [ref=e404]: Missing Ibiza?Bring the island home.
+      - paragraph [ref=e405]: "The island is closed for winter. Your table isn't. Sunset at Es Vedrà, the beach clubs, the night that went on too long: it's all on one board."
+    - generic [ref=e406]:
+      - figure "Sunset at Es Vedrà" [ref=e407]:
+        - img "Monopoly Ibiza at sunset" [ref=e408]
+      - figure "Own the night" [ref=e411]
+      - figure "Beach club days" [ref=e415]:
+        - img "Monopoly Ibiza at a beach club" [ref=e416]
+      - figure "Next to your photos" [ref=e419]:
+        - img "Monopoly Ibiza on a shelf with holiday photos" [ref=e420]
+  - generic [ref=e424]:
+    - generic [ref=e425]:
+      - generic [ref=e426]: For your Ibiza crew
+      - heading "Same crew. Same clubs. Different game." [level=2] [ref=e427]: Same crew. Same clubs.Different game.
+      - paragraph [ref=e428]: You went as a group, so play as a group. Fight over Ushuaïa like it's 4am again. Split the board, or give everyone their own.
+      - generic [ref=e429]:
+        - generic [ref=e430]:
+          - generic [ref=e431]: Split one board with
+          - generic [ref=e432]: 4 friends
+        - slider "Number of friends" [ref=e433]: "4"
+        - generic [ref=e434]:
+          - generic [ref=e435]: €22,50 each
+          - generic [ref=e436]: Christmas gift€89,99 for the board
+    - generic [ref=e437]:
+      - generic [ref=e438]:
+        - img "Two Monopoly Ibiza boards" [ref=e439]
+        - generic [ref=e440]:
+          - generic [ref=e441]: 2 boards
+          - generic [ref=e442]: €80,00 per board
+          - generic [ref=e443]: €159,99 €179,98
+          - generic [ref=e444]: One to keep, one to give.
+          - button "Choose 2 boards" [ref=e445] [cursor=pointer]
+      - generic [ref=e446]:
+        - img "Five Monopoly Ibiza boards" [ref=e447]
+        - generic [ref=e448]:
+          - generic [ref=e449]: 5 boards
+          - generic [ref=e450]: €75,00 per board
+          - generic [ref=e451]: €374,99 €449,95
+          - generic [ref=e452]: One for everyone in the group chat.
+          - button "Choose 5 boards" [ref=e453] [cursor=pointer]
+      - generic [ref=e454]:
+        - generic [ref=e455]: 10×
+        - generic [ref=e456]:
+          - generic [ref=e457]: 10 boards · €70,00 per board
+          - text: €699,99 €899,90 · for the office, the club or the whole villa.
+        - button "Choose 10 boards" [ref=e458] [cursor=pointer]
+  - generic [ref=e460]:
+    - generic [ref=e461]:
+      - generic [ref=e462]: Unboxed on camera
+      - heading "\"No way. They actually made this.\"" [level=2] [ref=e463]
+      - paragraph [ref=e464]: Tap to watch with sound.
+    - generic [ref=e465]:
+      - generic [ref=e466] [cursor=pointer]: "\"Ibiza is my favourite place in the world…\""
+      - generic [ref=e470] [cursor=pointer]: The birthday present reveal
+      - generic [ref=e474] [cursor=pointer]: The Chance cards up close
+      - generic [ref=e478] [cursor=pointer]: "\"Played Monopoly as a kid…\""
+  - generic [ref=e483]:
+    - generic [ref=e484]:
+      - generic [ref=e485]: Compare
+      - heading "Another souvenir vs. Monopoly Ibiza" [level=2] [ref=e486]
+      - paragraph [ref=e487]: Both remind you of the island. Only one gets played every time the crew comes over.
+    - generic [ref=e488]:
+      - table [ref=e489]:
+        - rowgroup [ref=e490]:
+          - row [ref=e491]:
+            - columnheader [ref=e492]
+            - columnheader "Magnet, T-shirt, poster" [ref=e493]
+            - columnheader "Monopoly Ibiza" [ref=e494]
+          - row [ref=e495]:
+            - cell "Your places" [ref=e496]
+            - cell "✕ \"Ibiza\" in big letters" [ref=e497]
+            - cell "✓ Ushuaïa, Hï, Blue Marlin and more, by name" [ref=e498]
+          - row [ref=e499]:
+            - cell "What you do with it" [ref=e500]
+            - cell "✕ Look at it once" [ref=e501]
+            - cell "✓ A whole night, again and again" [ref=e502]
+          - row [ref=e503]:
+            - cell "With friends" [ref=e504]
+            - cell "✕ Not really" [ref=e505]
+            - cell "✓ Made for game night" [ref=e506]
+          - row [ref=e507]:
+            - cell "Where to get it" [ref=e508]
+            - cell "✕ Every shop at the airport" [ref=e509]
+            - cell "✓ Limited Edition" [ref=e510]
+          - row [ref=e511]:
+            - cell "As a gift" [ref=e512]
+            - cell "✕ \"Oh… thanks\"" [ref=e513]
+            - cell "✓ \"No way. They made this?!\"" [ref=e514]
+      - generic [ref=e516]:
+        - img "Monopoly Ibiza board with money and cards" [ref=e517]
+        - generic:
+          - generic: Real club names
+          - generic: Ibiza Chance cards
+          - generic: Full game, not décor
+  - generic [ref=e519]:
+    - generic [ref=e520]:
+      - generic [ref=e521]: In the news
+      - heading "The island's own Monopoly" [level=2] [ref=e522]
+    - generic [ref=e523]:
+      - 'link "Diario de Ibiza The Ibiza version of Monopoly: details of the exclusive edition inspired by the White Isle October 2024 · read the article →" [ref=e524] [cursor=pointer]':
+        - /url: https://www.diariodeibiza.com/featured/ibiza-version-monopoly-details-exclusive-edition-game-inspired-white-isle/
+        - generic [ref=e525]: Diario de Ibiza
+        - generic [ref=e526]: "The Ibiza version of Monopoly: details of the exclusive edition inspired by the White Isle"
+        - generic [ref=e527]: October 2024 · read the article →
+      - 'link "Clubbing TV Monopoly Ibiza: bring the White Isle to your living room November 2024 · read the article →" [ref=e528] [cursor=pointer]':
+        - /url: https://clubbingtv.com/monopoly-ibiza-bring-the-white-isle-to-your-living-room-transformez-votre-salon-en-ile-blanche/
+        - generic [ref=e529]: Clubbing TV
+        - generic [ref=e530]: "Monopoly Ibiza: bring the White Isle to your living room"
+        - generic [ref=e531]: November 2024 · read the article →
+      - link "Mr. Afterparty Monopoly launches official Ibiza edition April 2025 · read the article →" [ref=e532] [cursor=pointer]:
+        - /url: https://mrafter.party/news/monopoly-launches-official-ibiza-edition/
+        - generic [ref=e533]: Mr. Afterparty
+        - generic [ref=e534]: Monopoly launches official Ibiza edition
+        - generic [ref=e535]: April 2025 · read the article →
+  - generic [ref=e537]:
+    - heading "Questions" [level=2] [ref=e538]
+    - generic [ref=e539]:
+      - group [ref=e540]:
+        - generic "Which places are on the board? +" [ref=e541] [cursor=pointer]
+        - paragraph [ref=e542]: The island's best-known clubs, beach clubs and restaurants, including Ushuaïa Ibiza, Hï Ibiza, Blue Marlin, UNVRS, Nassau Beach, BAHIA Talamanca, 1742 and Ibiza Padel Academy.
+      - group [ref=e543]:
+        - generic "Will it arrive before Christmas? +" [ref=e544] [cursor=pointer]
+      - group [ref=e545]:
+        - generic "Do you ship outside the EU? +" [ref=e546] [cursor=pointer]
+      - group [ref=e547]:
+        - generic "Is it cheaper if I order more boards? +" [ref=e548] [cursor=pointer]
+      - group [ref=e549]:
+        - generic "What is the gold gift box? +" [ref=e550] [cursor=pointer]
+      - group [ref=e551]:
+        - generic "Can you send it straight to the person I'm giving it to? +" [ref=e552] [cursor=pointer]
+      - group [ref=e553]:
+        - generic "What if something is wrong with my order? +" [ref=e554] [cursor=pointer]
+  - generic [ref=e558]:
+    - img "Monopoly Ibiza in the gold gift box" [ref=e560]
+    - generic [ref=e561]:
+      - generic [ref=e562]: Order in time for Christmas
+      - heading "Put Ibiza under the tree." [level=2] [ref=e563]: Put Ibizaunder the tree.
+      - generic [ref=e564]:
+        - generic [ref=e565]:
+          - generic [ref=e566]: "15"
+          - text: days
+        - generic [ref=e567]:
+          - generic [ref=e568]: "07"
+          - text: hrs
+        - generic [ref=e569]:
+          - generic [ref=e570]: "55"
+          - text: min
+        - generic [ref=e571]:
+          - generic [ref=e572]: "34"
+          - text: sec
+      - group "Number of boards" [ref=e573]:
+        - button "1 board €89,99" [ref=e574] [cursor=pointer]:
+          - generic [ref=e575]: 1 board
+          - generic [ref=e576]: €89,99
+        - button "2 boards €80 each" [ref=e577] [cursor=pointer]:
+          - generic [ref=e578]: 2 boards
+          - generic [ref=e579]: €80 each
+        - button "5 boards €75 each" [ref=e580] [cursor=pointer]:
+          - generic [ref=e581]: 5 boards
+          - generic [ref=e582]: €75 each
+        - button "10 boards €70 each" [ref=e583] [cursor=pointer]:
+          - generic [ref=e584]: 10 boards
+          - generic [ref=e585]: €70 each
+      - generic [ref=e586]:
+        - button "1 board · €89,99" [ref=e587] [cursor=pointer]
+        - button "1 board + gold box · €109,98" [ref=e588] [cursor=pointer]
+  - contentinfo [ref=e589]:
+    - generic [ref=e590]: © 2026 BoardPlanet Ltd · 71-75 Shelton Street, London. Monopoly® Ibiza is a registered trademark of Hasbro, Inc.Preview of the Christmas page. Prices and delivery date to be confirmed.
+  - complementary "Cart" [ref=e591]:
+    - generic [ref=e592]:
+      - generic [ref=e593]: Your cart
+      - button "Close" [ref=e594] [cursor=pointer]
+    - generic [ref=e597]: 🎄 Christmas · add 1 board to start
+    - generic [ref=e600]: Your cart is empty.Ibiza is waiting.
+    - generic [ref=e602]:
+      - generic [ref=e603]:
+        - generic [ref=e604]: Total
+        - generic [ref=e605]: €0,00
+      - button "Checkout" [ref=e606] [cursor=pointer]
+  - button "🎁 Get it for Christmas · €89,99" [ref=e608] [cursor=pointer]
+  - button "Uitleg" [ref=e610] [cursor=pointer]

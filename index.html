@@ -495,6 +495,14 @@ body.uitleg .note{display:block}
 
 @media (prefers-reduced-motion:reduce){.snow{display:none}*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
+<style>
+.xlogo{position:relative;display:inline-block}
+.xlogo .lhat{position:absolute;left:-14px;top:-15px;width:30px;height:auto;transform:rotate(-22deg);filter:drop-shadow(0 2px 2px rgba(0,0,0,.35));pointer-events:none}
+.xlogo .lsnow{position:absolute;left:3px;right:3px;top:-3px;height:7px;border-radius:6px 6px 3px 3px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2);pointer-events:none;
+ -webkit-mask:radial-gradient(circle at 5px 7px,#000 4px,transparent 4.5px) 0 0/10px 7px repeat-x,linear-gradient(#000,#000) 0 0/100% 3px no-repeat;
+ mask:radial-gradient(circle at 5px 7px,#000 4px,transparent 4.5px) 0 0/10px 7px repeat-x,linear-gradient(#000,#000) 0 0/100% 3px no-repeat}
+@media(max-width:760px){.xlogo .lhat{width:24px;left:-11px;top:-12px}}
+</style>
 </head>
 <body>
 
@@ -507,7 +515,7 @@ body.uitleg .note{display:block}
         <button class="burger" aria-label="Menu"><svg class="ico" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
         <button class="search-d" aria-label="Search"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
       </div>
-      <a class="logo" href="#top"><img src="img/logo.png" alt="Monopoly"></a>
+      <a class="logo xlogo" href="#top"><img src="img/logo.png" alt="Monopoly"><svg class="lhat" viewBox="0 0 64 56" aria-hidden="true"><path d="M8 44C10 24 22 8 40 8c8 0 14 6 16 14l-8 4c-2-5-5-8-9-8-9 0-16 12-17 26z" fill="#E3202F"/><path d="M10 46c-4-2-4-8 1-9 12-3 32-3 44 0 5 1 5 7 1 9-14 3-32 3-46 0z" fill="#fff"/><circle cx="54" cy="26" r="7" fill="#fff"/></svg><i class="lsnow" aria-hidden="true"></i></a>
       <div class="icons">
         <button aria-label="Account" class="search-d"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></button>
         <button class="cartbtn" id="openCart" aria-label="Cart"><svg class="ico" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><span class="n" id="cartN">0</span></button>
@@ -545,11 +553,11 @@ body.uitleg .note{display:block}
 
     <div class="opts" id="opts">
       <button class="opt on" data-q="1"><span class="rd"></span><span><b>1 × Monopoly Ibiza</b><small>For you, or one very lucky person</small></span><span class="pr">€89,99</span></button>
-      <button class="opt" data-q="2"><span class="tag">Most popular</span><span class="rd"></span><span><b>2 × Monopoly Ibiza</b><small>One to keep, one to give · €80,00 per board</small></span><span class="pr">€159,99<s>€179,98</s></span></button>
-      <button class="opt" data-q="5"><span class="rd"></span><span><b>5 × Monopoly Ibiza</b><small>The whole crew · €75,00 per board</small></span><span class="pr">€374,99<s>€449,95</s></span></button>
-      <button class="opt" data-q="10"><span class="rd"></span><span><b>10 × Monopoly Ibiza</b><small>Family, team or villa · €70,00 per board</small></span><span class="pr">€699,99<s>€899,90</s></span></button>
+      <button class="opt" data-q="2"><span class="tag">Most popular</span><span class="rd"></span><span><b>2 × Monopoly Ibiza</b><small>One to keep, one to give · €79,99 per board</small></span><span class="pr">€159,99<s>€179,98</s></span></button>
+      <button class="opt" data-q="5"><span class="rd"></span><span><b>5 × Monopoly Ibiza</b><small>The whole crew · €74,99 per board</small></span><span class="pr">€374,99<s>€449,95</s></span></button>
+      <button class="opt" data-q="10"><span class="rd"></span><span><b>10 × Monopoly Ibiza</b><small>Family, team or villa · €67,99 per board</small></span><span class="pr">€679,99<s>€899,90</s></span></button>
     </div>
-    <div class="note" style="top:395px;left:-240px"><b>Staffel</b>1 = €89,99 · 2 = €159,99 (gegeven) · 5 = €374,99 en 10 = €699,99 zijn voorstellen (€75 en €70 per bord). Graag bevestigen.</div>
+    <div class="note" style="top:395px;left:-240px"><b>Staffel</b>1 = €89,99 · 2 = €159,99 (gegeven) · 5 = €374,99 en 10 = €679,99 zijn voorstellen (€74,99 en €67,99 per bord). Graag bevestigen.</div>
     <label class="addon" id="addonRow"><input type="checkbox" id="wrapChk"><img src="img/goldbox-empty-open.jpg" alt="Gold magnetic gift box"><span><b>Gift-ready in a gold box</b><small>Made to fit the game exactly · magnetic lid · per board</small></span><span class="p">+€19,99</span></label>
     <div class="note" style="top:660px;left:-240px"><b>Gouden doos</b>Upsell van €19,99 per bord, net boven de knop. Wie een cadeau koopt, wil het mooi geven.</div>
 
@@ -700,9 +708,9 @@ body.uitleg .note{display:block}
       <div class="note" style="bottom:-30px;right:0"><b>Samen één cadeau</b>Gedeeld door de groep is €89,99 een klein bedrag per persoon. Daarna de bundels voor wie meer wil.</div>
     </div>
     <div class="bundles reveal">
-      <div class="bundle"><img src="img/ai-09-duo-xmas.jpg" alt="Two Monopoly Ibiza boards" loading="lazy"><div class="in"><b>2 boards</b><span class="pp">€80,00 per board</span><span>€159,99 <s>€179,98</s></span><span style="font-size:13px;color:var(--muted)">One to keep, one to give.</span><button class="btn" data-add data-q="2">Choose 2 boards</button></div></div>
-      <div class="bundle"><img src="img/ai-10-vijf-xmas.jpg" alt="Five Monopoly Ibiza boards" loading="lazy"><div class="in"><b>5 boards</b><span class="pp">€75,00 per board</span><span>€374,99 <s>€449,95</s></span><span style="font-size:13px;color:var(--muted)">One for everyone in the group chat.</span><button class="btn" data-add data-q="5">Choose 5 boards</button></div></div>
-      <div class="bundle-wide"><span class="ic">10×</span><div><b>10 boards · €70,00 per board</b>€699,99 <s style="color:var(--dim)">€899,90</s> · for the office, the club or the whole villa.</div><button class="btn" data-add data-q="10">Choose 10 boards</button></div>
+      <div class="bundle"><img src="img/ai-09-duo-xmas.jpg" alt="Two Monopoly Ibiza boards" loading="lazy"><div class="in"><b>2 boards</b><span class="pp">€79,99 per board</span><span>€159,99 <s>€179,98</s></span><span style="font-size:13px;color:var(--muted)">One to keep, one to give.</span><button class="btn" data-add data-q="2">Choose 2 boards</button></div></div>
+      <div class="bundle"><img src="img/ai-10-vijf-xmas.jpg" alt="Five Monopoly Ibiza boards" loading="lazy"><div class="in"><b>5 boards</b><span class="pp">€74,99 per board</span><span>€374,99 <s>€449,95</s></span><span style="font-size:13px;color:var(--muted)">One for everyone in the group chat.</span><button class="btn" data-add data-q="5">Choose 5 boards</button></div></div>
+      <div class="bundle-wide"><span class="ic">10×</span><div><b>10 boards · €67,99 per board</b>€679,99 <s style="color:var(--dim)">€899,90</s> · for the office, the club or the whole villa.</div><button class="btn" data-add data-q="10">Choose 10 boards</button></div>
     </div>
   </div>
 </section>
@@ -774,7 +782,7 @@ body.uitleg .note{display:block}
       <details open><summary>Which places are on the board?</summary><p>The island's best-known clubs, beach clubs and restaurants, including Ushuaïa Ibiza, Hï Ibiza, Blue Marlin, UNVRS, Nassau Beach, BAHIA Talamanca, 1742 and Ibiza Padel Academy.</p></details>
       <details><summary>Will it arrive before Christmas?</summary><p>Orders placed before 23:30 ship the next working day, and you get tracking by email. Order by 16 December for delivery before Christmas in the UK and EU. We also ship outside Europe, including the US, Canada, Australia and the UAE: please order as early as possible.</p></details>
       <details><summary>Do you ship outside the EU?</summary><p>Yes. Besides the UK and the EU we ship worldwide, including the US, Canada, Australia and the UAE. Shipping costs are shown at checkout.</p></details>
-      <details><summary>Is it cheaper if I order more boards?</summary><p>Yes, the more boards, the lower the price per board: 1 board €89,99, 2 boards €159,99, 5 boards €374,99, 10 boards €699,99.</p></details>
+      <details><summary>Is it cheaper if I order more boards?</summary><p>Yes, the more boards, the lower the price per board: 1 board €89,99, 2 boards €159,99, 5 boards €374,99, 10 boards €679,99.</p></details>
       <details><summary>What is the gold gift box?</summary><p>A glossy gold box with a magnetic lid (42,5 × 33,3 × 9,7 cm), big enough for the board. Tick the box at the top of the page or add it in your cart: €19,99 per board.</p></details>
       <details><summary>Can you send it straight to the person I'm giving it to?</summary><p>Yes. Enter their address as the shipping address at checkout.</p></details>
       <details><summary>What if something is wrong with my order?</summary><p>Email info@ibizaboardgame.com and our team will help you as soon as possible. See our refund policy for returns.</p></details>
@@ -791,7 +799,7 @@ body.uitleg .note{display:block}
       <div class="eyebrow">Order in time for Christmas</div>
       <h2>Put Ibiza<br>under the tree.</h2>
       <div class="bigclock" id="bigClock"><div><b>--</b><span>days</span></div><div><b>--</b><span>hrs</span></div><div><b>--</b><span>min</span></div><div><b>--</b><span>sec</span></div></div>
-      <div class="qpick" role="group" aria-label="Number of boards"><button class="on" data-pq="1"><b>1 board</b><span>€89,99</span></button><button data-pq="2"><b>2 boards</b><span>€80 each</span></button><button data-pq="5"><b>5 boards</b><span>€75 each</span></button><button data-pq="10"><b>10 boards</b><span>€70 each</span></button></div>
+      <div class="qpick" role="group" aria-label="Number of boards"><button class="on" data-pq="1"><b>1 board</b><span>€89,99</span></button><button data-pq="2"><b>2 boards</b><span>€79,99 each</span></button><button data-pq="5"><b>5 boards</b><span>€74,99 each</span></button><button data-pq="10"><b>10 boards</b><span>€67,99 each</span></button></div>
       <div class="btns qbtns">
         <button class="cta white" data-add data-q="1" data-lbl="plain2">1 board · €89,99</button>
         <button class="cta ghost" data-add data-q="1" data-wrap="1" data-lbl="gold2">1 board + gold box · €109,98</button>
@@ -831,7 +839,7 @@ window.scrollTo(0,0);addEventListener('load',()=>window.scrollTo(0,0));
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const eur=n=>'€'+n.toFixed(2).replace('.',',');
-const PRICES={1:{now:89.99,was:89.99},2:{now:159.99,was:179.98},5:{now:374.99,was:449.95},10:{now:699.99,was:899.90}};
+const PRICES={1:{now:89.99,was:89.99},2:{now:159.99,was:179.98},5:{now:374.99,was:449.95},10:{now:679.99,was:899.90}};
 const WRAP=19.99;
 let sel=1;
 
@@ -869,7 +877,7 @@ function setSel(q){
   $('#pNow').textContent=eur(P.now+w); $('#pWas').textContent=q===1?'':eur(P.was+w);
   $('#pOff').textContent=q===1?'':'Save '+eur(P.was-P.now);
   $('#ctaP').textContent=eur(P.now+w);
-  $('#pNote').textContent=(q===1?'More boards, lower price per board':`${eur(P.now/q)} per board`)+(w?` · + ${q} gold box${q>1?'es':''}`:'');
+  $('#pNote').textContent=(q===1?'More boards, lower price per board':`${eur(Math.floor(P.now/q*100)/100)} per board`)+(w?` · + ${q} gold box${q>1?'es':''}`:'');
   $('#addonRow').classList.toggle('on',!!w);
 }
 $('#wrapChk').addEventListener('change',()=>setSel(sel));
@@ -888,9 +896,9 @@ function render(){
   $$('.ladder .mk').forEach(m=>m.classList.toggle('on',n>=+m.dataset.at));
   let t;
   if(n===0)t='<b>🎄 Christmas</b> · add 1 board to start';
-  else if(n<2)t='Add 1 more board for <b>€80,00 per board</b>';
-  else if(n<5)t=`<b>€80,00 per board unlocked</b> · ${5-n} more for <b>€75,00 per board</b>`;
-  else if(n<10)t=`<b>€75,00 per board unlocked</b> · ${10-n} more for <b>€70,00 per board</b>`;
+  else if(n<2)t='Add 1 more board for <b>€79,99 per board</b>';
+  else if(n<5)t=`<b>€79,99 per board unlocked</b> · ${5-n} more for <b>€74,99 per board</b>`;
+  else if(n<10)t=`<b>€74,99 per board unlocked</b> · ${10-n} more for <b>€67,99 per board</b>`;
   else t='<b>Lowest price per board unlocked</b> 🎉';
   if($('#tbText'))$('#tbText').innerHTML=t; $('#drLadTxt').innerHTML=t;
   // body
